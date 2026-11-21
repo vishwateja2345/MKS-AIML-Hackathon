@@ -1,0 +1,12 @@
+* text=auto
+*.parquet binary
+*.npy binary
+*.npz binary
+*.png binary
+*.pdf binary
+*.pptx binary
+*.mp4 binary
+*.woff binary
+*.woff2 binary
+*.bin binary
+*.zip binary
