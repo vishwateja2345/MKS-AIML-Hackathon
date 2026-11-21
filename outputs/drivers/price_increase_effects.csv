@@ -1,0 +1,8 @@
+Year,Increase_Pct,NovDec_Before_Index,JanFeb_After_Index,Prebuy_Signal
+2020,2.0,1.063,1.113,False
+2021,2.5,1.103,1.059,False
+2022,5.0,0.902,0.964,False
+2023,9.0,1.121,0.924,True
+2024,4.5,0.978,0.976,False
+2025,3.7,1.017,1.025,False
+2026,3.7,0.975,0.961,False

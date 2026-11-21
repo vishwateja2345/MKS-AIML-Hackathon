@@ -1,0 +1,699 @@
+{
+  "method": "partial correlation of log fixed-composition family demand with the lagged indicator, month dummies and linear trend partialled out; COVID months excluded; chip shortage excluded for ELA",
+  "leading_indicator_by_family": [
+    {
+      "Product_Family": "Brake & Safety Systems",
+      "Leading_Indicator": "Auto_Production_YoY_Pct",
+      "Lag_Months": 2,
+      "Elasticity_per_point": 0.0085,
+      "Partial_R2": 0.411,
+      "Corr_All": 0.671,
+      "Best_Lag_All": 2,
+      "Lag_Early": 2.0,
+      "Lag_Late": "4",
+      "Lag_Stable": false,
+      "Sign_Stable": true,
+      "Rolling_Lags": "6:1:2:2:2:2:6:3:3:4"
+    },
+    {
+      "Product_Family": "Chassis & Structural",
+      "Leading_Indicator": "Fuel_Price_Index",
+      "Lag_Months": 1,
+      "Elasticity_per_point": -0.0044,
+      "Partial_R2": 0.523,
+      "Corr_All": -0.741,
+      "Best_Lag_All": 1,
+      "Lag_Early": 0.0,
+      "Lag_Late": "2",
+      "Lag_Stable": false,
+      "Sign_Stable": true,
+      "Rolling_Lags": "6:0:0:0:0:0:0:0:0:0"
+    },
+    {
+      "Product_Family": "Electrical Assemblies",
+      "Leading_Indicator": "New_Vehicle_Orders_Index",
+      "Lag_Months": 2,
+      "Elasticity_per_point": 0.0214,
+      "Partial_R2": 0.761,
+      "Corr_All": 0.907,
+      "Best_Lag_All": 3,
+      "Lag_Early": NaN,
+      "Lag_Late": "3",
+      "Lag_Stable": false,
+      "Sign_Stable": false,
+      "Rolling_Lags": "2:3:3:3"
+    },
+    {
+      "Product_Family": "Hydraulic Systems",
+      "Leading_Indicator": "ISM_Manufacturing_PMI",
+      "Lag_Months": 3,
+      "Elasticity_per_point": 0.0257,
+      "Partial_R2": 0.841,
+      "Corr_All": 0.925,
+      "Best_Lag_All": 2,
+      "Lag_Early": 4.0,
+      "Lag_Late": "2",
+      "Lag_Stable": false,
+      "Sign_Stable": true,
+      "Rolling_Lags": "4:4:4:3:3:2:3:2:2:2"
+    },
+    {
+      "Product_Family": "Powertrain Components",
+      "Leading_Indicator": "New_Vehicle_Orders_Index",
+      "Lag_Months": 3,
+      "Elasticity_per_point": 0.01,
+      "Partial_R2": 0.471,
+      "Corr_All": 0.613,
+      "Best_Lag_All": 3,
+      "Lag_Early": 2.0,
+      "Lag_Late": "3",
+      "Lag_Stable": true,
+      "Sign_Stable": true,
+      "Rolling_Lags": "3:2:3:0:0:6:4:3:3:3"
+    },
+    {
+      "Product_Family": "Precision Machined Parts",
+      "Leading_Indicator": "ISM_Manufacturing_PMI",
+      "Lag_Months": 2,
+      "Elasticity_per_point": 0.0126,
+      "Partial_R2": 0.582,
+      "Corr_All": 0.79,
+      "Best_Lag_All": 1,
+      "Lag_Early": 1.0,
+      "Lag_Late": "2",
+      "Lag_Stable": true,
+      "Sign_Stable": true,
+      "Rolling_Lags": "2:2:0:0:0:1:5:3:2:2"
+    },
+    {
+      "Product_Family": "Thermal Management",
+      "Leading_Indicator": "ISM_Manufacturing_PMI",
+      "Lag_Months": 0,
+      "Elasticity_per_point": 0.0168,
+      "Partial_R2": 0.502,
+      "Corr_All": 0.709,
+      "Best_Lag_All": 0,
+      "Lag_Early": 12.0,
+      "Lag_Late": "1",
+      "Lag_Stable": false,
+      "Sign_Stable": false,
+      "Rolling_Lags": "6:0:0:6:6:0:1:2:2:3"
+    },
+    {
+      "Product_Family": "All families",
+      "Leading_Indicator": "ISM_Manufacturing_PMI",
+      "Lag_Months": 0,
+      "Elasticity_per_point": 0.0136,
+      "Partial_R2": 0.599,
+      "Corr_All": 0.777,
+      "Best_Lag_All": 1,
+      "Lag_Early": 1.0,
+      "Lag_Late": "1",
+      "Lag_Stable": true,
+      "Sign_Stable": true,
+      "Rolling_Lags": "1:1:0:0:6:1:6:3:2:2"
+    }
+  ],
+  "ev_shift": {
+    "share_by_year": {
+      "EV": {
+        "2019": 0.0,
+        "2020": 0.0032,
+        "2021": 0.015,
+        "2022": 0.031,
+        "2023": 0.0597,
+        "2024": 0.0924,
+        "2025": 0.0991,
+        "2026": 0.0984
+      },
+      "ICE": {
+        "2019": 0.2414,
+        "2020": 0.2194,
+        "2021": 0.2042,
+        "2022": 0.1842,
+        "2023": 0.1565,
+        "2024": 0.1387,
+        "2025": 0.1304,
+        "2026": 0.13
+      },
+      "Universal": {
+        "2019": 0.7586,
+        "2020": 0.7774,
+        "2021": 0.7809,
+        "2022": 0.7848,
+        "2023": 0.7838,
+        "2024": 0.7688,
+        "2025": 0.7705,
+        "2026": 0.7715
+      }
+    },
+    "units_by_year": {
+      "EV": {
+        "2019": 45.0,
+        "2020": 3456.0,
+        "2021": 23789.0,
+        "2022": 45776.0,
+        "2023": 90427.0,
+        "2024": 158041.0,
+        "2025": 166507.0,
+        "2026": 142522.0
+      },
+      "ICE": {
+        "2019": 321598.0,
+        "2020": 234349.0,
+        "2021": 324534.0,
+        "2022": 272349.0,
+        "2023": 236937.0,
+        "2024": 237297.0,
+        "2025": 218926.0,
+        "2026": 188284.0
+      },
+      "Universal": {
+        "2019": 1010768.0,
+        "2020": 830281.0,
+        "2021": 1241202.0,
+        "2022": 1160467.0,
+        "2023": 1186940.0,
+        "2024": 1314942.0,
+        "2025": 1294040.0,
+        "2026": 1117213.0
+      }
+    },
+    "same_sku_growth_2019_to_2025": {
+      "ICE": -0.411,
+      "Universal": 0.017
+    },
+    "corr_ev_share_vs_ev_adoption_index": 0.9729980868134711,
+    "ice_same_sku_cagr_2019_2025": -0.0845,
+    "years_covered": 7.833333333333333,
+    "replacement_pairs": [
+      {
+        "Successor": "ELA-015",
+        "Predecessor": "ELA-014",
+        "Predecessor_Application": "ICE",
+        "Successor_Application": "EV",
+        "Launch": "2023-03",
+        "Status": "Active"
+      },
+      {
+        "Successor": "HYD-021",
+        "Predecessor": "HYD-020",
+        "Predecessor_Application": "ICE",
+        "Successor_Application": "Universal",
+        "Launch": "2024-06",
+        "Status": "Active"
+      },
+      {
+        "Successor": "PMP-018",
+        "Predecessor": "PMP-017",
+        "Predecessor_Application": "ICE",
+        "Successor_Application": "ICE",
+        "Launch": "2022-01",
+        "Status": "Active"
+      },
+      {
+        "Successor": "PMP-020",
+        "Predecessor": "PMP-003",
+        "Predecessor_Application": "ICE",
+        "Successor_Application": "EV",
+        "Launch": "2027-06",
+        "Status": "Planned Launch"
+      },
+      {
+        "Successor": "PTC-027",
+        "Predecessor": "PTC-025",
+        "Predecessor_Application": "ICE",
+        "Successor_Application": "EV",
+        "Launch": "2021-03",
+        "Status": "Active"
+      },
+      {
+        "Successor": "PTC-028",
+        "Predecessor": "PTC-026",
+        "Predecessor_Application": "ICE",
+        "Successor_Application": "Universal",
+        "Launch": "2023-12",
+        "Status": "Active"
+      },
+      {
+        "Successor": "PTC-029",
+        "Predecessor": "PTC-005",
+        "Predecessor_Application": "ICE",
+        "Successor_Application": "EV",
+        "Launch": "2027-03",
+        "Status": "Planned Launch"
+      },
+      {
+        "Successor": "THM-010",
+        "Predecessor": "THM-009",
+        "Predecessor_Application": "ICE",
+        "Successor_Application": "EV",
+        "Launch": "2022-09",
+        "Status": "Active"
+      },
+      {
+        "Successor": "THM-012",
+        "Predecessor": "THM-001",
+        "Predecessor_Application": "ICE",
+        "Successor_Application": "Universal",
+        "Launch": "2027-10",
+        "Status": "Planned Launch"
+      }
+    ],
+    "ice_replaced_by_ev_or_universal": 8
+  },
+  "price_increase_prebuy": [
+    {
+      "Year": 2020,
+      "Increase_Pct": 2.0,
+      "NovDec_Before_Index": 1.063,
+      "JanFeb_After_Index": 1.113,
+      "Prebuy_Signal": false
+    },
+    {
+      "Year": 2021,
+      "Increase_Pct": 2.5,
+      "NovDec_Before_Index": 1.103,
+      "JanFeb_After_Index": 1.059,
+      "Prebuy_Signal": false
+    },
+    {
+      "Year": 2022,
+      "Increase_Pct": 5.0,
+      "NovDec_Before_Index": 0.902,
+      "JanFeb_After_Index": 0.964,
+      "Prebuy_Signal": false
+    },
+    {
+      "Year": 2023,
+      "Increase_Pct": 9.0,
+      "NovDec_Before_Index": 1.121,
+      "JanFeb_After_Index": 0.924,
+      "Prebuy_Signal": true
+    },
+    {
+      "Year": 2024,
+      "Increase_Pct": 4.5,
+      "NovDec_Before_Index": 0.978,
+      "JanFeb_After_Index": 0.976,
+      "Prebuy_Signal": false
+    },
+    {
+      "Year": 2025,
+      "Increase_Pct": 3.7,
+      "NovDec_Before_Index": 1.017,
+      "JanFeb_After_Index": 1.025,
+      "Prebuy_Signal": false
+    },
+    {
+      "Year": 2026,
+      "Increase_Pct": 3.7,
+      "NovDec_Before_Index": 0.975,
+      "JanFeb_After_Index": 0.961,
+      "Prebuy_Signal": false
+    }
+  ],
+  "event_effects_highlights": [
+    {
+      "Event_ID": "EV-001",
+      "Event_Type": "Price Change",
+      "Scope_Value": "All",
+      "Start": "2019-01",
+      "Ratio_To_Level": 0.829,
+      "Ratio_To_Level_Shipped": 0.827,
+      "Ratio_Next_Month": 0.902,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-002",
+      "Event_Type": "Holiday",
+      "Scope_Value": "Asia Pacific",
+      "Start": "2019-02",
+      "Ratio_To_Level": 0.628,
+      "Ratio_To_Level_Shipped": 0.631,
+      "Ratio_Next_Month": 1.068,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-004",
+      "Event_Type": "Holiday",
+      "Scope_Value": "North America",
+      "Start": "2019-07",
+      "Ratio_To_Level": 0.64,
+      "Ratio_To_Level_Shipped": 0.638,
+      "Ratio_Next_Month": 1.092,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-005",
+      "Event_Type": "Holiday",
+      "Scope_Value": "Europe",
+      "Start": "2019-08",
+      "Ratio_To_Level": 0.446,
+      "Ratio_To_Level_Shipped": 0.447,
+      "Ratio_Next_Month": 1.085,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-006",
+      "Event_Type": "Corporate",
+      "Scope_Value": "All",
+      "Start": "2019-10",
+      "Ratio_To_Level": 1.171,
+      "Ratio_To_Level_Shipped": 1.172,
+      "Ratio_Next_Month": 1.101,
+      "Effect": "rise"
+    },
+    {
+      "Event_ID": "EV-008",
+      "Event_Type": "Holiday",
+      "Scope_Value": "Asia Pacific",
+      "Start": "2020-01",
+      "Ratio_To_Level": 0.74,
+      "Ratio_To_Level_Shipped": 0.74,
+      "Ratio_Next_Month": 0.872,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-009",
+      "Event_Type": "Disruption",
+      "Scope_Value": "Asia Pacific",
+      "Start": "2020-02",
+      "Ratio_To_Level": 0.69,
+      "Ratio_To_Level_Shipped": 0.69,
+      "Ratio_Next_Month": 1.101,
+      "Effect": "dip + catch-up next month"
+    },
+    {
+      "Event_ID": "EV-010",
+      "Event_Type": "Disruption",
+      "Scope_Value": "Europe",
+      "Start": "2020-03",
+      "Ratio_To_Level": 0.535,
+      "Ratio_To_Level_Shipped": 0.535,
+      "Ratio_Next_Month": 0.676,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-011",
+      "Event_Type": "Disruption",
+      "Scope_Value": "India",
+      "Start": "2020-04",
+      "Ratio_To_Level": 0.277,
+      "Ratio_To_Level_Shipped": 0.276,
+      "Ratio_Next_Month": 0.648,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-012",
+      "Event_Type": "Disruption",
+      "Scope_Value": "Latin America",
+      "Start": "2020-04",
+      "Ratio_To_Level": 0.543,
+      "Ratio_To_Level_Shipped": 0.544,
+      "Ratio_Next_Month": 0.81,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-013",
+      "Event_Type": "Disruption",
+      "Scope_Value": "North America",
+      "Start": "2020-04",
+      "Ratio_To_Level": 0.449,
+      "Ratio_To_Level_Shipped": 0.45,
+      "Ratio_Next_Month": 0.423,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-015",
+      "Event_Type": "Holiday",
+      "Scope_Value": "North America",
+      "Start": "2020-07",
+      "Ratio_To_Level": 0.471,
+      "Ratio_To_Level_Shipped": 0.472,
+      "Ratio_Next_Month": 0.936,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-016",
+      "Event_Type": "Holiday",
+      "Scope_Value": "Europe",
+      "Start": "2020-08",
+      "Ratio_To_Level": 0.402,
+      "Ratio_To_Level_Shipped": 0.403,
+      "Ratio_Next_Month": 1.071,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-018",
+      "Event_Type": "Holiday",
+      "Scope_Value": "Asia Pacific",
+      "Start": "2021-02",
+      "Ratio_To_Level": 0.627,
+      "Ratio_To_Level_Shipped": 0.638,
+      "Ratio_Next_Month": 1.138,
+      "Effect": "dip + catch-up next month"
+    },
+    {
+      "Event_ID": "EV-019",
+      "Event_Type": "Supply Constraint",
+      "Scope_Value": "Electrical Assemblies",
+      "Start": "2021-03",
+      "Ratio_To_Level": 1.143,
+      "Ratio_To_Level_Shipped": 0.793,
+      "Ratio_Next_Month": 1.07,
+      "Effect": "supply constraint (shipments down, demand not)"
+    },
+    {
+      "Event_ID": "EV-021",
+      "Event_Type": "Holiday",
+      "Scope_Value": "North America",
+      "Start": "2021-07",
+      "Ratio_To_Level": 0.738,
+      "Ratio_To_Level_Shipped": 0.735,
+      "Ratio_Next_Month": 1.195,
+      "Effect": "dip + catch-up next month"
+    },
+    {
+      "Event_ID": "EV-022",
+      "Event_Type": "Holiday",
+      "Scope_Value": "Europe",
+      "Start": "2021-08",
+      "Ratio_To_Level": 0.497,
+      "Ratio_To_Level_Shipped": 0.482,
+      "Ratio_Next_Month": 1.012,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-024",
+      "Event_Type": "Market Entry",
+      "Scope_Value": "Middle East & Africa",
+      "Start": "2022-01",
+      "Ratio_To_Level": 0.248,
+      "Ratio_To_Level_Shipped": 0.244,
+      "Ratio_Next_Month": 0.552,
+      "Effect": "level shift (new region)"
+    },
+    {
+      "Event_ID": "EV-025",
+      "Event_Type": "Holiday",
+      "Scope_Value": "Asia Pacific",
+      "Start": "2022-02",
+      "Ratio_To_Level": 0.612,
+      "Ratio_To_Level_Shipped": 0.614,
+      "Ratio_Next_Month": 1.002,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-026",
+      "Event_Type": "Holiday",
+      "Scope_Value": "Middle East & Africa",
+      "Start": "2022-04",
+      "Ratio_To_Level": 0.71,
+      "Ratio_To_Level_Shipped": 0.691,
+      "Ratio_Next_Month": 0.907,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-028",
+      "Event_Type": "Holiday",
+      "Scope_Value": "North America",
+      "Start": "2022-07",
+      "Ratio_To_Level": 0.591,
+      "Ratio_To_Level_Shipped": 0.594,
+      "Ratio_Next_Month": 1.075,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-029",
+      "Event_Type": "Holiday",
+      "Scope_Value": "Europe",
+      "Start": "2022-08",
+      "Ratio_To_Level": 0.469,
+      "Ratio_To_Level_Shipped": 0.465,
+      "Ratio_Next_Month": 1.044,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-031",
+      "Event_Type": "Price Change",
+      "Scope_Value": "All",
+      "Start": "2023-01",
+      "Ratio_To_Level": 0.835,
+      "Ratio_To_Level_Shipped": 0.839,
+      "Ratio_Next_Month": 0.872,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-032",
+      "Event_Type": "Holiday",
+      "Scope_Value": "Asia Pacific",
+      "Start": "2023-01",
+      "Ratio_To_Level": 0.701,
+      "Ratio_To_Level_Shipped": 0.707,
+      "Ratio_Next_Month": 0.75,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-035",
+      "Event_Type": "Corporate",
+      "Scope_Value": "Asia Pacific",
+      "Start": "2023-07",
+      "Ratio_To_Level": 1.216,
+      "Ratio_To_Level_Shipped": 1.206,
+      "Ratio_Next_Month": 1.023,
+      "Effect": "rise"
+    },
+    {
+      "Event_ID": "EV-036",
+      "Event_Type": "Holiday",
+      "Scope_Value": "North America",
+      "Start": "2023-07",
+      "Ratio_To_Level": 0.624,
+      "Ratio_To_Level_Shipped": 0.627,
+      "Ratio_Next_Month": 1.09,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-037",
+      "Event_Type": "Holiday",
+      "Scope_Value": "Europe",
+      "Start": "2023-08",
+      "Ratio_To_Level": 0.478,
+      "Ratio_To_Level_Shipped": 0.478,
+      "Ratio_Next_Month": 1.099,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-038",
+      "Event_Type": "Customer Event",
+      "Scope_Value": "Nexon Motor Group | Europe",
+      "Start": "2023-10",
+      "Ratio_To_Level": 0.219,
+      "Ratio_To_Level_Shipped": 0.219,
+      "Ratio_Next_Month": 0.811,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-041",
+      "Event_Type": "Holiday",
+      "Scope_Value": "Asia Pacific",
+      "Start": "2024-02",
+      "Ratio_To_Level": 0.64,
+      "Ratio_To_Level_Shipped": 0.641,
+      "Ratio_Next_Month": 0.998,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-044",
+      "Event_Type": "Holiday",
+      "Scope_Value": "North America",
+      "Start": "2024-07",
+      "Ratio_To_Level": 0.614,
+      "Ratio_To_Level_Shipped": 0.614,
+      "Ratio_Next_Month": 1.072,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-045",
+      "Event_Type": "Holiday",
+      "Scope_Value": "Europe",
+      "Start": "2024-08",
+      "Ratio_To_Level": 0.481,
+      "Ratio_To_Level_Shipped": 0.482,
+      "Ratio_Next_Month": 1.084,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-049",
+      "Event_Type": "Holiday",
+      "Scope_Value": "Middle East & Africa",
+      "Start": "2025-03",
+      "Ratio_To_Level": 0.813,
+      "Ratio_To_Level_Shipped": 0.815,
+      "Ratio_Next_Month": 1.01,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-050",
+      "Event_Type": "Holiday",
+      "Scope_Value": "North America",
+      "Start": "2025-07",
+      "Ratio_To_Level": 0.6,
+      "Ratio_To_Level_Shipped": 0.602,
+      "Ratio_Next_Month": 1.062,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-051",
+      "Event_Type": "Holiday",
+      "Scope_Value": "Europe",
+      "Start": "2025-08",
+      "Ratio_To_Level": 0.464,
+      "Ratio_To_Level_Shipped": 0.467,
+      "Ratio_Next_Month": 1.031,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-052",
+      "Event_Type": "Customer Event",
+      "Scope_Value": "Helios Auto Parts | India",
+      "Start": "2025-09",
+      "Ratio_To_Level": 1.283,
+      "Ratio_To_Level_Shipped": 1.286,
+      "Ratio_Next_Month": NaN,
+      "Effect": "level shift"
+    },
+    {
+      "Event_ID": "EV-054",
+      "Event_Type": "Holiday",
+      "Scope_Value": "Asia Pacific",
+      "Start": "2026-02",
+      "Ratio_To_Level": 0.614,
+      "Ratio_To_Level_Shipped": 0.614,
+      "Ratio_Next_Month": 0.986,
+      "Effect": "dip"
+    },
+    {
+      "Event_ID": "EV-056",
+      "Event_Type": "Holiday",
+      "Scope_Value": "North America",
+      "Start": "2026-07",
+      "Ratio_To_Level": 0.679,
+      "Ratio_To_Level_Shipped": 0.682,
+      "Ratio_Next_Month": 1.118,
+      "Effect": "dip + catch-up next month"
+    },
+    {
+      "Event_ID": "EV-057",
+      "Event_Type": "Holiday",
+      "Scope_Value": "Europe",
+      "Start": "2026-08",
+      "Ratio_To_Level": 0.486,
+      "Ratio_To_Level_Shipped": 0.483,
+      "Ratio_Next_Month": 1.096,
+      "Effect": "dip"
+    }
+  ],
+  "runtime_s": 2.5
+}
