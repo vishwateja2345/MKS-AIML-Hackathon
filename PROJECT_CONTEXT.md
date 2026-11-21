@@ -262,9 +262,14 @@ Outside the repository, in the workspace folder that contains `celeris_control_t
 ## 11. Git and GitHub
 
 - Remote: `origin` = `https://github.com/vishwateja8483/MKS-AIML-Hackathon.git` (a private repository created by the
-  owner). Branch `main`, one commit, authored with the owner's GitHub no-reply address.
-- The history was squashed on purpose: the earlier commits carried a work email address. That older history is
-  kept only as a local branch, `backup-history-private`, on the author's machine. Never push it.
+  owner). Branch `main` is a chain of commits, one per group of files (code and documents, the web control tower, raw
+  data, outputs in parts, the demo video), all authored with the owner's GitHub no-reply address. The code and data are
+  identical to the tree verified in a fresh clone (section 10); only this file and one README line were added afterwards.
+- Why not one commit: the network here resets any single upload that runs longer than about 30 to 40 seconds ("curl 55,
+  Connection was reset"), so one push of about 200 MB fails. The history was therefore built as commits of about 20 MB,
+  pushed one by one. Push future large changes the same way (20 to 30 MB per commit); small changes push normally.
+- The earlier history was dropped on purpose because it carried a work email address. It is kept only as a local
+  branch, `backup-history-private`, on the author's machine. Never push it.
 - `.gitattributes` has `* text=auto` and marks binary types, so files are stored with LF and the repo works on Linux.
 - Ignored: `outputs/web/`, `web/node_modules/`, `scratch/`, `research/backtest_preds/`, caches. Tracked on purpose: `outputs/`
   (including the caches), `web/dist/`, `data/raw/`.
