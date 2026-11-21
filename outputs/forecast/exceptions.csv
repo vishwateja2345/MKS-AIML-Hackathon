@@ -1,0 +1,162 @@
+SKU_ID,Region,Product_Family,Customer_Name,Sales_Channel,Exception_Type,Detail,Units_At_Stake,Priority
+PTC-003,Europe,Powertrain Components,Solaris Automotive,Direct OEM,Lost account,"No orders for the last 12 months; forecast 0. Previous 12 months of orders: 1,371 units. Confirm with sales.",1371.0,1
+PTC-002,North America,Powertrain Components,Quantum Drive Systems,Tier-1 Distributor,Lost account,"No orders for the last 17 months; forecast 0. Previous 12 months of orders: 1,329 units. Confirm with sales.",1329.0,1
+BSS-082,India,Brake & Safety Systems,Quantum Drive Systems,Export,Lost account,"No orders for the last 10 months; forecast 0. Previous 12 months of orders: 1,141 units. Confirm with sales.",1141.0,1
+HYD-081,North America,Hydraulic Systems,Quantum Drive Systems,Aftermarket,Lost account,No orders for the last 19 months; forecast 0. Previous 12 months of orders: 934 units. Confirm with sales.,934.0,1
+HYD-061,Europe,Hydraulic Systems,Nexon Motor Group,Direct OEM,Lost account,No orders for the last 12 months; forecast 0. Previous 12 months of orders: 894 units. Confirm with sales.,894.0,1
+CSS-045,India,Chassis & Structural,Vantara Auto,Direct OEM,Lost account,No orders for the last 12 months; forecast 0. Previous 12 months of orders: 852 units. Confirm with sales.,852.0,1
+BSS-034,North America,Brake & Safety Systems,Solaris Automotive,Direct OEM,Lost account,No orders for the last 10 months; forecast 0. Previous 12 months of orders: 835 units. Confirm with sales.,835.0,1
+CSS-085,Europe,Chassis & Structural,Apex Tier One,Tier-1 Distributor,Lost account,No orders for the last 11 months; forecast 0. Previous 12 months of orders: 717 units. Confirm with sales.,717.0,1
+PMP-022,India,Precision Machined Parts,Helios Auto Parts,Aftermarket,Lost account,No orders for the last 10 months; forecast 0. Previous 12 months of orders: 593 units. Confirm with sales.,593.0,1
+PTC-038,North America,Powertrain Components,Vantara Auto,Aftermarket,Lost account,No orders for the last 12 months; forecast 0. Previous 12 months of orders: 576 units. Confirm with sales.,576.0,1
+ELA-040,North America,Electrical Assemblies,Crestline Manufacturing,Tier-1 Distributor,Lost account,No orders for the last 15 months; forecast 0. Previous 12 months of orders: 555 units. Confirm with sales.,555.0,1
+THM-015,North America,Thermal Management,Crestline Manufacturing,Aftermarket,Lost account,No orders for the last 16 months; forecast 0. Previous 12 months of orders: 553 units. Confirm with sales.,553.0,1
+CSS-062,Asia Pacific,Chassis & Structural,Quantum Drive Systems,Direct OEM,Lost account,No orders for the last 13 months; forecast 0. Previous 12 months of orders: 530 units. Confirm with sales.,530.0,1
+PMP-076,India,Precision Machined Parts,Meridian Assembly,Export,Lost account,No orders for the last 12 months; forecast 0. Previous 12 months of orders: 518 units. Confirm with sales.,518.0,1
+ELA-055,Latin America,Electrical Assemblies,Orion Driveline,Direct OEM,Lost account,No orders for the last 10 months; forecast 0. Previous 12 months of orders: 472 units. Confirm with sales.,472.0,1
+ELA-084,India,Electrical Assemblies,Vantara Auto,Tier-1 Distributor,Lost account,No orders for the last 12 months; forecast 0. Previous 12 months of orders: 358 units. Confirm with sales.,358.0,1
+BSS-008,North America,Brake & Safety Systems,Solaris Automotive,Tier-1 Distributor,Large change vs last year,"Next 12 months 2,081 vs last 12 months 3,577 (-42%)",1496.0,2
+THM-001,Europe,Thermal Management,Crestline Manufacturing,Tier-1 Distributor,EOL Announced,"Launch 2015-08, EOL 2027-12",995.0,2
+THM-001,Asia Pacific,Thermal Management,Nexon Motor Group,Direct OEM,EOL Announced,"Launch 2015-08, EOL 2027-12",988.0,2
+BSS-012,North America,Brake & Safety Systems,Helios Auto Parts,Tier-1 Distributor,Large change vs last year,"Next 12 months 1,145 vs last 12 months 194 (+490%)",951.0,2
+PMP-003,India,Precision Machined Parts,Crestline Manufacturing,Direct OEM,EOL Announced,"Launch 2018-12, EOL 2027-08",735.0,2
+BSS-012,Latin America,Brake & Safety Systems,Quantum Drive Systems,Tier-1 Distributor,Large change vs last year,Next 12 months 812 vs last 12 months 131 (+520%),681.0,2
+PMP-003,Asia Pacific,Precision Machined Parts,Nexon Motor Group,Tier-1 Distributor,EOL Announced,"Launch 2018-12, EOL 2027-08",632.0,2
+PTC-005,North America,Powertrain Components,Vantara Auto,Direct OEM,Large change vs last year,"Next 12 months 498 vs last 12 months 1,108 (-55%)",610.0,2
+BSS-012,Europe,Brake & Safety Systems,Solaris Automotive,Direct OEM,Large change vs last year,Next 12 months 698 vs last 12 months 104 (+571%),594.0,2
+BSS-012,Asia Pacific,Brake & Safety Systems,Quantum Drive Systems,Direct OEM,Large change vs last year,Next 12 months 674 vs last 12 months 84 (+702%),590.0,2
+THM-001,India,Thermal Management,Vantara Auto,Tier-1 Distributor,EOL Announced,"Launch 2015-08, EOL 2027-12",572.0,2
+CSS-084,Asia Pacific,Chassis & Structural,Solaris Automotive,Tier-1 Distributor,Large change vs last year,"Next 12 months 611 vs last 12 months 1,175 (-48%)",564.0,2
+PMP-028,North America,Precision Machined Parts,Vantara Auto,Direct OEM,Large change vs last year,"Next 12 months 805 vs last 12 months 1,306 (-38%)",501.0,2
+PTC-005,India,Powertrain Components,Meridian Assembly,Tier-1 Distributor,Large change vs last year,Next 12 months 421 vs last 12 months 919 (-54%),498.0,2
+PTC-005,North America,Powertrain Components,Vantara Auto,Direct OEM,EOL Announced,"Launch 2014-04, EOL 2027-05",498.0,2
+PMP-003,Europe,Precision Machined Parts,Quantum Drive Systems,Export,EOL Announced,"Launch 2018-12, EOL 2027-08",458.0,2
+THM-011,North America,Thermal Management,Orion Driveline,Tier-1 Distributor,Large change vs last year,Next 12 months 584 vs last 12 months 139 (+320%),445.0,2
+THM-001,North America,Thermal Management,Apex Tier One,Export,EOL Announced,"Launch 2015-08, EOL 2027-12",435.0,2
+PMP-072,North America,Precision Machined Parts,Meridian Assembly,Export,Large change vs last year,"Next 12 months 1,487 vs last 12 months 1,053 (+41%)",434.0,2
+THM-001,Latin America,Thermal Management,Apex Tier One,Tier-1 Distributor,EOL Announced,"Launch 2015-08, EOL 2027-12",429.0,2
+PTC-005,India,Powertrain Components,Meridian Assembly,Tier-1 Distributor,EOL Announced,"Launch 2014-04, EOL 2027-05",421.0,2
+PTC-005,Asia Pacific,Powertrain Components,Vantara Auto,Tier-1 Distributor,Large change vs last year,Next 12 months 238 vs last 12 months 644 (-63%),406.0,2
+THM-001,Middle East & Africa,Thermal Management,Kestrel Mobility,Tier-1 Distributor,EOL Announced,"Launch 2015-08, EOL 2027-12",400.0,2
+PMP-019,North America,Precision Machined Parts,Quantum Drive Systems,Tier-1 Distributor,Large change vs last year,Next 12 months 414 vs last 12 months 37 (+1019%),377.0,2
+PTC-005,Middle East & Africa,Powertrain Components,Falcon Gulf Motors,Aftermarket,Large change vs last year,Next 12 months 188 vs last 12 months 543 (-65%),355.0,2
+PMP-019,Europe,Precision Machined Parts,Meridian Assembly,Aftermarket,Large change vs last year,Next 12 months 368 vs last 12 months 31 (+1087%),337.0,2
+PMP-038,Europe,Precision Machined Parts,Solaris Automotive,Direct OEM,Large change vs last year,"Next 12 months 1,251 vs last 12 months 925 (+35%)",326.0,2
+PMP-003,North America,Precision Machined Parts,Orion Driveline,Aftermarket,EOL Announced,"Launch 2018-12, EOL 2027-08",324.0,2
+THM-011,Asia Pacific,Thermal Management,Apex Tier One,Aftermarket,Large change vs last year,Next 12 months 430 vs last 12 months 111 (+287%),319.0,2
+PTC-029,Asia Pacific,Powertrain Components,Solaris Automotive,Direct OEM,Planned Launch,"Launch 2027-03, EOL nan",306.0,2
+PMP-038,Asia Pacific,Precision Machined Parts,Orion Driveline,Export,Large change vs last year,"Next 12 months 1,086 vs last 12 months 799 (+36%)",287.0,2
+PMP-038,India,Precision Machined Parts,Helios Auto Parts,Direct OEM,Large change vs last year,"Next 12 months 1,046 vs last 12 months 762 (+37%)",284.0,2
+ELA-017,Europe,Electrical Assemblies,Nexon Motor Group,Direct OEM,Large change vs last year,Next 12 months 461 vs last 12 months 181 (+155%),280.0,2
+PMP-006,Europe,Precision Machined Parts,Vantara Auto,Direct OEM,Large change vs last year,"Next 12 months 1,074 vs last 12 months 795 (+35%)",279.0,2
+PMP-003,Latin America,Precision Machined Parts,Meridian Assembly,Direct OEM,EOL Announced,"Launch 2018-12, EOL 2027-08",275.0,2
+THM-061,Asia Pacific,Thermal Management,Quantum Drive Systems,Tier-1 Distributor,Large change vs last year,Next 12 months 814 vs last 12 months 545 (+49%),269.0,2
+PTC-029,Middle East & Africa,Powertrain Components,Atlas Mideast Components,Tier-1 Distributor,Planned Launch,"Launch 2027-03, EOL nan",259.0,2
+PMP-020,India,Precision Machined Parts,Vantara Auto,Tier-1 Distributor,Planned Launch,"Launch 2027-06, EOL nan",258.0,2
+PMP-073,North America,Precision Machined Parts,Solaris Automotive,Tier-1 Distributor,Large change vs last year,Next 12 months 973 vs last 12 months 715 (+36%),258.0,2
+PTC-005,Europe,Powertrain Components,Vantara Auto,Direct OEM,Large change vs last year,Next 12 months 212 vs last 12 months 470 (-55%),258.0,2
+ELA-017,North America,Electrical Assemblies,Quantum Drive Systems,Direct OEM,Large change vs last year,Next 12 months 385 vs last 12 months 130 (+196%),255.0,2
+THM-030,India,Thermal Management,Orion Driveline,Direct OEM,Large change vs last year,Next 12 months 928 vs last 12 months 684 (+36%),244.0,2
+PMP-072,Middle East & Africa,Precision Machined Parts,Falcon Gulf Motors,Tier-1 Distributor,Large change vs last year,Next 12 months 863 vs last 12 months 620 (+39%),243.0,2
+ELA-017,Asia Pacific,Electrical Assemblies,Crestline Manufacturing,Tier-1 Distributor,Large change vs last year,Next 12 months 379 vs last 12 months 138 (+175%),241.0,2
+CSS-036,North America,Chassis & Structural,Orion Driveline,Direct OEM,Large change vs last year,Next 12 months 283 vs last 12 months 523 (-46%),240.0,2
+PTC-005,Asia Pacific,Powertrain Components,Vantara Auto,Tier-1 Distributor,EOL Announced,"Launch 2014-04, EOL 2027-05",238.0,2
+THM-011,India,Thermal Management,Crestline Manufacturing,Aftermarket,Large change vs last year,Next 12 months 289 vs last 12 months 63 (+359%),226.0,2
+CSS-033,Asia Pacific,Chassis & Structural,Orion Driveline,Direct OEM,Large change vs last year,Next 12 months 396 vs last 12 months 618 (-36%),222.0,2
+PMP-019,Middle East & Africa,Precision Machined Parts,Atlas Mideast Components,Export,Large change vs last year,Next 12 months 243 vs last 12 months 25 (+872%),218.0,2
+PMP-039,North America,Precision Machined Parts,Solaris Automotive,Tier-1 Distributor,Large change vs last year,Next 12 months 734 vs last 12 months 519 (+41%),215.0,2
+THM-011,Europe,Thermal Management,Quantum Drive Systems,Direct OEM,Large change vs last year,Next 12 months 265 vs last 12 months 51 (+420%),214.0,2
+PMP-003,Middle East & Africa,Precision Machined Parts,Falcon Gulf Motors,Export,EOL Announced,"Launch 2018-12, EOL 2027-08",213.0,2
+PTC-005,Europe,Powertrain Components,Vantara Auto,Direct OEM,EOL Announced,"Launch 2014-04, EOL 2027-05",212.0,2
+PTC-054,India,Powertrain Components,Vantara Auto,Direct OEM,Large change vs last year,Next 12 months 165 vs last 12 months 360 (-54%),195.0,2
+PTC-005,Middle East & Africa,Powertrain Components,Falcon Gulf Motors,Aftermarket,EOL Announced,"Launch 2014-04, EOL 2027-05",188.0,2
+PTC-016,Europe,Powertrain Components,Helios Auto Parts,Export,Large change vs last year,Next 12 months 645 vs last 12 months 457 (+41%),188.0,2
+BSS-071,India,Brake & Safety Systems,Crestline Manufacturing,Direct OEM,Large change vs last year,Next 12 months 714 vs last 12 months 527 (+35%),187.0,2
+CSS-044,Asia Pacific,Chassis & Structural,Quantum Drive Systems,Tier-1 Distributor,Large change vs last year,Next 12 months 323 vs last 12 months 507 (-36%),184.0,2
+THM-011,Middle East & Africa,Thermal Management,Falcon Gulf Motors,Export,Large change vs last year,Next 12 months 234 vs last 12 months 58 (+303%),176.0,2
+ELA-049,Europe,Electrical Assemblies,Helios Auto Parts,Tier-1 Distributor,Large change vs last year,Next 12 months 213 vs last 12 months 381 (-44%),168.0,2
+PMP-014,Latin America,Precision Machined Parts,Vantara Auto,Tier-1 Distributor,Large change vs last year,Next 12 months 635 vs last 12 months 467 (+36%),168.0,2
+ELA-017,Latin America,Electrical Assemblies,Apex Tier One,Aftermarket,Large change vs last year,Next 12 months 260 vs last 12 months 94 (+177%),166.0,2
+CSS-081,Middle East & Africa,Chassis & Structural,Kestrel Mobility,Tier-1 Distributor,Large change vs last year,Next 12 months 299 vs last 12 months 464 (-36%),165.0,2
+ELA-013,India,Electrical Assemblies,Quantum Drive Systems,Export,Large change vs last year,Next 12 months 592 vs last 12 months 432 (+37%),160.0,2
+THM-079,Europe,Thermal Management,Vantara Auto,Direct OEM,Large change vs last year,Next 12 months 555 vs last 12 months 396 (+40%),159.0,2
+CSS-072,Latin America,Chassis & Structural,Meridian Assembly,Direct OEM,Large change vs last year,Next 12 months 570 vs last 12 months 417 (+37%),153.0,2
+PMP-020,North America,Precision Machined Parts,Nexon Motor Group,Direct OEM,Planned Launch,"Launch 2027-06, EOL nan",126.0,2
+PMP-020,Latin America,Precision Machined Parts,Solaris Automotive,Aftermarket,Planned Launch,"Launch 2027-06, EOL nan",93.0,2
+PMP-020,Middle East & Africa,Precision Machined Parts,Kestrel Mobility,Tier-1 Distributor,Planned Launch,"Launch 2027-06, EOL nan",72.0,2
+THM-059,North America,Thermal Management,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,46.0,2
+PTC-029,Latin America,Powertrain Components,Apex Tier One,Aftermarket,Planned Launch,"Launch 2027-03, EOL nan",43.0,2
+PTC-017,North America,Powertrain Components,Orion Driveline,Tier-1 Distributor,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,40.0,2
+BSS-083,North America,Brake & Safety Systems,Orion Driveline,Export,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,36.0,2
+PTC-005,Latin America,Powertrain Components,Helios Auto Parts,Export,EOL Announced,"Launch 2014-04, EOL 2027-05",30.0,2
+ELA-013,North America,Electrical Assemblies,Orion Driveline,Tier-1 Distributor,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,30.0,2
+THM-049,North America,Thermal Management,Orion Driveline,Aftermarket,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,30.0,2
+BSS-079,North America,Brake & Safety Systems,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,29.0,2
+BSS-019,North America,Brake & Safety Systems,Orion Driveline,Tier-1 Distributor,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,28.0,2
+THM-050,North America,Thermal Management,Orion Driveline,Tier-1 Distributor,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,28.0,2
+BSS-005,North America,Brake & Safety Systems,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,27.0,2
+THM-012,Europe,Thermal Management,Solaris Automotive,Direct OEM,Planned Launch,"Launch 2027-10, EOL nan",26.0,2
+BSS-073,North America,Brake & Safety Systems,Orion Driveline,Aftermarket,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,25.0,2
+PTC-079,North America,Powertrain Components,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,25.0,2
+THM-064,North America,Thermal Management,Orion Driveline,Tier-1 Distributor,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,23.0,2
+PTC-049,North America,Powertrain Components,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,22.0,2
+THM-036,North America,Thermal Management,Orion Driveline,Tier-1 Distributor,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,21.0,2
+THM-074,North America,Thermal Management,Orion Driveline,Aftermarket,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,21.0,2
+THM-065,North America,Thermal Management,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,20.0,2
+PMP-048,North America,Precision Machined Parts,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,19.0,2
+HYD-052,North America,Hydraulic Systems,Orion Driveline,Aftermarket,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,18.0,2
+PTC-007,North America,Powertrain Components,Orion Driveline,Tier-1 Distributor,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,18.0,2
+PTC-085,North America,Powertrain Components,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,17.0,2
+THM-011,North America,Thermal Management,Orion Driveline,Tier-1 Distributor,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,17.0,2
+THM-046,North America,Thermal Management,Orion Driveline,Aftermarket,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,17.0,2
+CSS-026,North America,Chassis & Structural,Orion Driveline,Export,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,16.0,2
+CSS-030,North America,Chassis & Structural,Orion Driveline,Export,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,16.0,2
+PMP-068,North America,Precision Machined Parts,Orion Driveline,Tier-1 Distributor,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,16.0,2
+CSS-052,North America,Chassis & Structural,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,15.0,2
+PMP-054,North America,Precision Machined Parts,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,15.0,2
+HYD-022,North America,Hydraulic Systems,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,14.0,2
+PMP-036,North America,Precision Machined Parts,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,14.0,2
+HYD-061,North America,Hydraulic Systems,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,13.0,2
+HYD-062,North America,Hydraulic Systems,Orion Driveline,Aftermarket,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,13.0,2
+THM-012,Latin America,Thermal Management,Nexon Motor Group,Aftermarket,Planned Launch,"Launch 2027-10, EOL nan",12.0,2
+CSS-020,North America,Chassis & Structural,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,12.0,2
+CSS-021,North America,Chassis & Structural,Orion Driveline,Aftermarket,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,12.0,2
+CSS-046,North America,Chassis & Structural,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,12.0,2
+HYD-011,North America,Hydraulic Systems,Orion Driveline,Aftermarket,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,12.0,2
+HYD-016,North America,Hydraulic Systems,Orion Driveline,Aftermarket,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,12.0,2
+THM-012,North America,Thermal Management,Vantara Auto,Direct OEM,Planned Launch,"Launch 2027-10, EOL nan",11.0,2
+BSS-037,North America,Brake & Safety Systems,Orion Driveline,Export,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,11.0,2
+PMP-013,North America,Precision Machined Parts,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,11.0,2
+THM-051,North America,Thermal Management,Orion Driveline,Export,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,11.0,2
+BSS-052,North America,Brake & Safety Systems,Orion Driveline,Export,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,10.0,2
+CSS-042,North America,Chassis & Structural,Orion Driveline,Aftermarket,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,9.0,2
+ELA-086,North America,Electrical Assemblies,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,9.0,2
+HYD-027,North America,Hydraulic Systems,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,9.0,2
+HYD-031,North America,Hydraulic Systems,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,9.0,2
+HYD-037,North America,Hydraulic Systems,Orion Driveline,Aftermarket,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,9.0,2
+ELA-031,North America,Electrical Assemblies,Orion Driveline,Tier-1 Distributor,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,8.0,2
+BSS-035,North America,Brake & Safety Systems,Orion Driveline,Aftermarket,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,7.0,2
+BSS-049,North America,Brake & Safety Systems,Orion Driveline,Export,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,7.0,2
+CSS-008,North America,Chassis & Structural,Orion Driveline,Export,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,7.0,2
+CSS-019,North America,Chassis & Structural,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,7.0,2
+CSS-084,North America,Chassis & Structural,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,7.0,2
+CSS-036,North America,Chassis & Structural,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,6.0,2
+HYD-004,North America,Hydraulic Systems,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,6.0,2
+HYD-009,North America,Hydraulic Systems,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,4.0,2
+HYD-014,North America,Hydraulic Systems,Orion Driveline,Tier-1 Distributor,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,4.0,2
+PMP-003,North America,Precision Machined Parts,Orion Driveline,Aftermarket,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,4.0,2
+PMP-046,North America,Precision Machined Parts,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,4.0,2
+PTC-041,North America,Powertrain Components,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,4.0,2
+BSS-010,North America,Brake & Safety Systems,Orion Driveline,Export,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,3.0,2
+HYD-063,North America,Hydraulic Systems,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,0.0,2
+PMP-058,North America,Precision Machined Parts,Orion Driveline,Tier-1 Distributor,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,0.0,2
+PTC-057,North America,Powertrain Components,Orion Driveline,Direct OEM,Known event in forecast window,EV-062 Orion Driveline NA retooling Jul-Aug 2027,0.0,2
+THM-020,India,Thermal Management,Crestline Manufacturing,Export,Recent customer switch,Account changed 2025-01; level based on post-switch months,861.0,3
+THM-047,India,Thermal Management,Helios Auto Parts,Export,Recent customer switch,Account changed 2025-01; level based on post-switch months,852.0,3
+PMP-015,Europe,Precision Machined Parts,Apex Tier One,Export,Recent customer switch,Account changed 2025-04; level based on post-switch months,787.0,3
+BSS-081,North America,Brake & Safety Systems,Apex Tier One,Export,Recent customer switch,Account changed 2025-01; level based on post-switch months,422.0,3
+PTC-050,Europe,Powertrain Components,Quantum Drive Systems,Direct OEM,Recent customer switch,Account changed 2025-05; level based on post-switch months,356.0,3
+PTC-029,Asia Pacific,Powertrain Components,Solaris Automotive,Direct OEM,Wide forecast range,P10-P90 range is 2.6x the P50 total,306.0,3
+PTC-029,Middle East & Africa,Powertrain Components,Atlas Mideast Components,Tier-1 Distributor,Wide forecast range,P10-P90 range is 2.6x the P50 total,259.0,3
+PMP-020,India,Precision Machined Parts,Vantara Auto,Tier-1 Distributor,Wide forecast range,P10-P90 range is 2.6x the P50 total,258.0,3
+THM-003,Latin America,Thermal Management,Solaris Automotive,Export,Recent customer switch,Account changed 2025-01; level based on post-switch months,252.0,3

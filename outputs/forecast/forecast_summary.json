@@ -1,0 +1,494 @@
+{
+  "rows": 58219,
+  "test_rows": 58219,
+  "forecast_total_units_p50": 2746832,
+  "forecast_total_units_p10_rowsum": 1793792,
+  "forecast_total_units_p90_rowsum": 4046334,
+  "forecast_total_revenue_p50_usd": 2464629729.6099997,
+  "history_last_19m_unconstrained_units": 2687550.0,
+  "forecast_vs_last_19m": 0.022058008223102776,
+  "backtest_overall": [
+    {
+      "Method": "naive_seasonal",
+      "WAPE": 0.3673311041973209,
+      "Bias": -0.05200444712102287
+    },
+    {
+      "Method": "ma12",
+      "WAPE": 0.4989775636079489,
+      "Bias": -0.044755351803202684
+    },
+    {
+      "Method": "seasonal_ma",
+      "WAPE": 0.49413322360782463,
+      "Bias": -0.04925490980460762
+    },
+    {
+      "Method": "tsb",
+      "WAPE": 0.49967488639194946,
+      "Bias": -0.06773108321275724
+    },
+    {
+      "Method": "croston_sba",
+      "WAPE": 0.5018887288502375,
+      "Bias": -0.10413819302214695
+    },
+    {
+      "Method": "ets_damped",
+      "WAPE": 0.49879393088723795,
+      "Bias": -0.04864109625594735
+    },
+    {
+      "Method": "ens_tw",
+      "WAPE": 0.2740094530246258,
+      "Bias": -0.03807195200363133
+    },
+    {
+      "Method": "ens_twf2",
+      "WAPE": 0.2732614818810211,
+      "Bias": -0.03718840502275614
+    },
+    {
+      "Method": "ens_twf2b",
+      "WAPE": 0.2735295512300667,
+      "Bias": -0.03808268363209123
+    },
+    {
+      "Method": "lvl_tw",
+      "WAPE": 0.26783304346850745,
+      "Bias": -0.06820060213581003
+    },
+    {
+      "Method": "lvl_twf2",
+      "WAPE": 0.2679764095413601,
+      "Bias": -0.054616856746455035
+    },
+    {
+      "Method": "lvl_twf2b",
+      "WAPE": 0.2685683319336483,
+      "Bias": -0.05227707231918652
+    },
+    {
+      "Method": "ours",
+      "WAPE": 0.2631515024781169,
+      "Bias": -0.041149313285017815
+    },
+    {
+      "Method": "fable_structural",
+      "WAPE": 0.2680984230089734,
+      "Bias": 0.001280529883630725
+    },
+    {
+      "Method": "astra_dynamic_factors",
+      "WAPE": 0.26201423537181867,
+      "Bias": -0.100432760332135
+    },
+    {
+      "Method": "astra_cadence",
+      "WAPE": 0.2580686933697634,
+      "Bias": -0.03829938078418281
+    },
+    {
+      "Method": "final",
+      "WAPE": 0.2529425386376654,
+      "Bias": -0.04465023112942623
+    }
+  ],
+  "interval_check_last_fold": {
+    "fold": "2025-03",
+    "coverage_p10_p90": 0.8071453651685393,
+    "share_below_p10": 0.10912921348314607,
+    "share_above_p90": 0.08372542134831461,
+    "coverage_by_size": {
+      "15-30": 0.817,
+      "30-60": 0.804,
+      "5-15": 0.808,
+      "60+": 0.805,
+      "<5": 0.807
+    }
+  },
+  "integer_rule": {
+    "zero_threshold": 2.5,
+    "nested_thresholds": {
+      "2023-09": 4.0,
+      "2024-03": 4.0,
+      "2024-09": 2.5,
+      "2025-03": 2.5
+    },
+    "backtest_wape_continuous": 0.2529425386376654,
+    "backtest_wape_rounded": 0.2528837441882054,
+    "backtest_wape_integer_nested": 0.25286884239444757
+  },
+  "recipe": {
+    "label": "Stacked ensemble: LightGBM x nested correction + structural + dynamic-factor models",
+    "members": {
+      "ens_tw": {
+        "params": {
+          "learning_rate": 0.05,
+          "num_leaves": 63,
+          "min_data_in_leaf": 100,
+          "feature_fraction": 0.8,
+          "bagging_fraction": 0.8,
+          "bagging_freq": 1,
+          "lambda_l2": 1.0,
+          "verbose": -1,
+          "num_threads": 6,
+          "seed": 7,
+          "objective": "tweedie",
+          "tweedie_variance_power": 1.2
+        },
+        "rounds": 600,
+        "features": "base",
+        "training_origins": "T-1, T-3, ..."
+      },
+      "ens_twf2": {
+        "params": {
+          "learning_rate": 0.05,
+          "num_leaves": 63,
+          "min_data_in_leaf": 100,
+          "feature_fraction": 0.8,
+          "bagging_fraction": 0.8,
+          "bagging_freq": 1,
+          "lambda_l2": 1.0,
+          "verbose": -1,
+          "num_threads": 6,
+          "seed": 7,
+          "objective": "tweedie",
+          "tweedie_variance_power": 1.2
+        },
+        "rounds": 600,
+        "features": "pooled",
+        "training_origins": "T-1, T-3, ..."
+      },
+      "ens_twf2b": {
+        "params": {
+          "learning_rate": 0.05,
+          "num_leaves": 127,
+          "min_data_in_leaf": 300,
+          "feature_fraction": 0.6,
+          "bagging_fraction": 0.8,
+          "bagging_freq": 1,
+          "lambda_l2": 1.0,
+          "verbose": -1,
+          "num_threads": 6,
+          "seed": 11,
+          "objective": "tweedie",
+          "tweedie_variance_power": 1.3
+        },
+        "rounds": 500,
+        "features": "pooled",
+        "training_origins": "T-1, T-3, ..."
+      },
+      "lvl_tw": {
+        "params": {
+          "learning_rate": 0.05,
+          "num_leaves": 63,
+          "min_data_in_leaf": 100,
+          "feature_fraction": 0.8,
+          "bagging_fraction": 0.8,
+          "bagging_freq": 1,
+          "lambda_l2": 1.0,
+          "verbose": -1,
+          "num_threads": 6,
+          "seed": 7,
+          "objective": "tweedie",
+          "tweedie_variance_power": 1.2
+        },
+        "rounds": 600,
+        "features": "level (features_level.py)",
+        "training_origins": "T-2, T-4, ..."
+      },
+      "lvl_twf2": {
+        "params": {
+          "learning_rate": 0.05,
+          "num_leaves": 63,
+          "min_data_in_leaf": 100,
+          "feature_fraction": 0.8,
+          "bagging_fraction": 0.8,
+          "bagging_freq": 1,
+          "lambda_l2": 1.0,
+          "verbose": -1,
+          "num_threads": 6,
+          "seed": 7,
+          "objective": "tweedie",
+          "tweedie_variance_power": 1.2
+        },
+        "rounds": 600,
+        "features": "level (features_level.py)",
+        "training_origins": "T-2, T-4, ..."
+      },
+      "lvl_twf2b": {
+        "params": {
+          "learning_rate": 0.05,
+          "num_leaves": 127,
+          "min_data_in_leaf": 300,
+          "feature_fraction": 0.6,
+          "bagging_fraction": 0.8,
+          "bagging_freq": 1,
+          "lambda_l2": 1.0,
+          "verbose": -1,
+          "num_threads": 6,
+          "seed": 11,
+          "objective": "tweedie",
+          "tweedie_variance_power": 1.3
+        },
+        "rounds": 500,
+        "features": "level (features_level.py)",
+        "training_origins": "T-2, T-4, ..."
+      }
+    },
+    "correction": {
+      "signals": [
+        "lm",
+        "evr",
+        "icer",
+        "anc",
+        "l24",
+        "gg"
+      ],
+      "ridge": 0.001,
+      "clip": [
+        0.5,
+        2.0
+      ],
+      "aggregate_penalty": {
+        "family_month": 0.25,
+        "total_month": 0.25
+      },
+      "ew_anchor": {
+        "half_life": 18,
+        "window": 60,
+        "min_months": 12
+      }
+    },
+    "calibration_origins": [
+      "2021-03",
+      "2021-09",
+      "2021-12",
+      "2022-03",
+      "2022-06",
+      "2022-09",
+      "2022-12",
+      "2023-03",
+      "2023-06",
+      "2023-09",
+      "2023-12",
+      "2024-03",
+      "2024-06",
+      "2024-09",
+      "2024-12",
+      "2025-03",
+      "2025-06",
+      "2025-09",
+      "2025-12",
+      "2026-03"
+    ],
+    "stack": {
+      "components": [
+        "ours",
+        "fable_structural",
+        "astra_dynamic_factors",
+        "astra_cadence"
+      ],
+      "weighting": "equal",
+      "external_solutions": {
+        "fable": [
+          "Structural"
+        ],
+        "astra": [
+          "DynamicFactors",
+          "Lab_Mixed"
+        ]
+      },
+      "weights_by_origin": {
+        "2023-03": {
+          "ours": 0.25,
+          "fable_structural": 0.25,
+          "astra_dynamic_factors": 0.25,
+          "astra_cadence": 0.25
+        },
+        "2023-09": {
+          "ours": 0.25,
+          "fable_structural": 0.25,
+          "astra_dynamic_factors": 0.25,
+          "astra_cadence": 0.25
+        },
+        "2024-03": {
+          "ours": 0.25,
+          "fable_structural": 0.25,
+          "astra_dynamic_factors": 0.25,
+          "astra_cadence": 0.25
+        },
+        "2024-09": {
+          "ours": 0.25,
+          "fable_structural": 0.25,
+          "astra_dynamic_factors": 0.25,
+          "astra_cadence": 0.25
+        },
+        "2025-03": {
+          "ours": 0.25,
+          "fable_structural": 0.25,
+          "astra_dynamic_factors": 0.25,
+          "astra_cadence": 0.25
+        },
+        "2026-10": {
+          "ours": 0.25,
+          "fable_structural": 0.25,
+          "astra_dynamic_factors": 0.25,
+          "astra_cadence": 0.25
+        }
+      }
+    },
+    "coefficients_by_origin": {
+      "2023-03": {
+        "lm": 0.3574,
+        "evr": 0.2723,
+        "icer": -0.0087,
+        "anc": 0.2777,
+        "l24": -0.0675,
+        "gg": -0.0134
+      },
+      "2023-09": {
+        "lm": 0.3876,
+        "evr": 0.3242,
+        "icer": -0.0179,
+        "anc": 0.1255,
+        "l24": 0.2348,
+        "gg": -0.042
+      },
+      "2024-03": {
+        "lm": 0.4082,
+        "evr": 0.3394,
+        "icer": -0.0411,
+        "anc": 0.2188,
+        "l24": 0.1779,
+        "gg": -0.0824
+      },
+      "2024-09": {
+        "lm": 0.4443,
+        "evr": 0.3485,
+        "icer": -0.0279,
+        "anc": 0.1689,
+        "l24": 0.2113,
+        "gg": -0.0615
+      },
+      "2025-03": {
+        "lm": 0.4822,
+        "evr": 0.3715,
+        "icer": -0.0183,
+        "anc": 0.1834,
+        "l24": 0.1662,
+        "gg": -0.0756
+      },
+      "2026-10": {
+        "lm": 0.473,
+        "evr": 0.3841,
+        "icer": -0.0181,
+        "anc": 0.1528,
+        "l24": 0.2203,
+        "gg": -0.0866
+      }
+    }
+  },
+  "launch_ramp": {
+    "0": 0.3,
+    "1": 0.441,
+    "2": 0.635,
+    "3": 0.736,
+    "4": 0.822,
+    "5": 0.815,
+    "6": 0.934,
+    "7": 1.028,
+    "8": 1.122,
+    "9": 1.153,
+    "10": 1.173,
+    "11": 1.136,
+    "12": 1.227,
+    "13": 1.192,
+    "14": 1.293,
+    "15": 1.106,
+    "16": 1.207,
+    "17": 1.109,
+    "18": 1.255,
+    "19": 1.323,
+    "20": 1.474,
+    "21": 1.469,
+    "22": 1.45,
+    "23": 1.372,
+    "24": 1.452,
+    "25": 1.394,
+    "26": 1.575,
+    "27": 1.59,
+    "28": 1.721,
+    "29": 1.745
+  },
+  "rundown_curve": {
+    "0": 0.648,
+    "1": 0.517,
+    "2": 0.45,
+    "3": 0.526
+  },
+  "replacement_pairs": [
+    {
+      "Successor": "ELA-015",
+      "Predecessor": "ELA-014",
+      "Launch": "2023-03",
+      "Predecessor_EOL": "2023-06",
+      "Predecessor_Level": "72.666664",
+      "Successor_Level_Months_6_17": 124.66666412353516
+    },
+    {
+      "Successor": "HYD-021",
+      "Predecessor": "HYD-020",
+      "Launch": "2024-06",
+      "Predecessor_EOL": "2024-09",
+      "Predecessor_Level": "142.5",
+      "Successor_Level_Months_6_17": 112.91666412353516
+    },
+    {
+      "Successor": "PMP-018",
+      "Predecessor": "PMP-017",
+      "Launch": "2022-01",
+      "Predecessor_EOL": "2022-03",
+      "Predecessor_Level": "173.08333",
+      "Successor_Level_Months_6_17": 245.5833282470703
+    },
+    {
+      "Successor": "PTC-027",
+      "Predecessor": "PTC-025",
+      "Launch": "2021-03",
+      "Predecessor_EOL": "2021-06",
+      "Predecessor_Level": "110.416664",
+      "Successor_Level_Months_6_17": 55.0
+    },
+    {
+      "Successor": "PTC-028",
+      "Predecessor": "PTC-026",
+      "Launch": "2023-12",
+      "Predecessor_EOL": "2024-03",
+      "Predecessor_Level": "97.083336",
+      "Successor_Level_Months_6_17": 164.4166717529297
+    },
+    {
+      "Successor": "THM-010",
+      "Predecessor": "THM-009",
+      "Launch": "2022-09",
+      "Predecessor_EOL": "2022-12",
+      "Predecessor_Level": "199.91667",
+      "Successor_Level_Months_6_17": 214.0833282470703
+    }
+  ],
+  "future_event": {
+    "event": "EV-062",
+    "factor": 0.17,
+    "factor_source": "backtest",
+    "aggregate_demand_ratio": 0.24721048640450655,
+    "rows": 124,
+    "units_removed": 4469.953029202258,
+    "analogue": "EV-038 Nexon Motor Group Europe strike",
+    "analogue_first_month_after": 0.9212436355757773
+  },
+  "runtime_s": 231,
+  "exceptions": 161,
+  "procurement_rows": 21453
+}
