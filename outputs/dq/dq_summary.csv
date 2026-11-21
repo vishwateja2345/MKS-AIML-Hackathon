@@ -1,0 +1,42 @@
+File,Category,Issue_Type,Action,Severity,Rows_Affected
+events_calendar.csv,Missing value,Open-ended event (blank End_Date),Treated as permanent from Start_Date,info,1
+inventory_stockouts.csv,Reconciliation,Fill_Rate_Pct reported although nothing was requested or carried in,Fill rate set to blank (undefined); month treated as zero demand,warning,825
+inventory_stockouts.csv,Reconciliation,Fill_Rate_Pct does not reconcile with Shipped / (Requested + Carried_In),Recomputed from units,error,766
+macro_indicators.csv,Value error,"Auto_Production_YoY_Pct stored as a fraction, not percent",Multiplied by 100,error,12
+macro_indicators.csv,Duplicate,Duplicate month with conflicting values,Kept the row consistent with neighbouring months,error,1
+macro_indicators.csv,Missing value,Missing value in EV_Adoption_Index,Linear interpolation,error,1
+macro_indicators.csv,Missing value,Missing value in Fuel_Price_Index,Linear interpolation,error,1
+macro_indicators.csv,Missing value,Missing value in Industrial_Util_Rate_Pct,Linear interpolation,error,1
+macro_indicators.csv,Missing value,Missing value in New_Vehicle_Orders_Index,Linear interpolation,error,1
+macro_indicators.csv,Missing value,Missing value in Vehicle_Inventory_Days,Linear interpolation,error,1
+macro_indicators.csv,Value error,ISM_Manufacturing_PMI decimal-shift error (x0.1),Rescaled by a power of ten,error,1
+sku_master.csv,Reference data,Business_Unit contradicts transactions (each family belongs to one BU),Replaced with the BU used in every transaction of the family,error,1
+sku_master.csv,Reference data,Transactions before master Launch_Date,Effective launch = first transaction month (transactions kept),error,1
+train.csv,Format,Non-standard Date format,Parsed to YYYY-MM,error,9821
+train.csv,Label,Region label variant,Mapped to one of 6 regions,error,6117
+train.csv,Format,"SKU_ID format (case, separator, padding, spaces)",Standardised to FAM-NNN,error,3683
+train.csv,Label,Sales_Channel label variant,Mapped to one of 4 channels,error,3683
+train.csv,Duplicate,"Exact duplicate row (same Record_ID, values and Load_Timestamp)",Extra copy dropped,error,2946
+train.csv,Missing value,Units_Sold blank but revenue present,Units = Revenue / Unit price,error,2545
+train.csv,Label,"Customer_Name variant (case, spacing, 'Inc.', typo)",Matched to canonical customer,error,2455
+train.csv,Missing value,Product_Family blank,Filled from SKU code / sku_master,error,1228
+train.csv,Missing row,Month missing from the extract inside a SKU-region's active span,"Added as an explicit missing row (not zero, rule 3)",warning,982
+train.csv,Missing value,SKU_Description blank,Filled from sku_master,error,982
+train.csv,Missing value,Region blank,Recovered from Record_ID sequence,error,737
+train.csv,Duplicate,Record_ID loaded twice with different values,Kept the row with the latest Load_Timestamp (rule 2),error,736
+train.csv,Missing value,"Units_Sold blank or '-' on a zero-order row (price 0, revenue 0)",Set to 0 (every zero-order row in the file carries price 0),error,667
+train.csv,Value error,Unit price recorded in cents (x100),Set to SKU list price,error,614
+train.csv,Value error,"Unit price in EUR, not USD (x0.89; Europe Jan-Mar 2022)",Set to USD list price,error,498
+train.csv,Value error,Negative Units_Sold,Sign flipped (magnitude matches the series level),error,491
+train.csv,Reconciliation,Revenue_USD off by a power of ten (units consistent with series),Revenue = Units x Unit price,error,427
+train.csv,Value error,"Units recorded in packs of 10 (price x10, units /10; India Jul-Dec 2021)",Units x10 (exact Shipped_Units where in stockout file); price set to list price,error,385
+train.csv,Value error,Units_Sold off by a power of ten (revenue consistent with list price),Units = Revenue / Unit price,error,366
+train.csv,Missing value,Units_Sold blank and not recoverable,"Kept as missing (not zero, rule 3); excluded from training targets",warning,332
+train.csv,Value error,Zero unit price on a shipped row,Set to SKU list price,error,295
+train.csv,Reconciliation,Month disagrees with Date,Recomputed from Date (rule 1),error,246
+train.csv,Reconciliation,Revenue_USD != Units_Sold x Unit_Price_USD,Revenue recomputed,error,184
+train.csv,Missing value,Revenue_USD blank,Revenue recomputed,error,48
+train.csv,Format,Units_Sold with thousands separator,"Parsed as a number, then checked against revenue",warning,44
+train.csv,Reconciliation,Units_Sold contradicts Shipped_Units in stockout file,Units_Sold = Shipped_Units (stockout file is the shipment record),error,37
+train.csv,Value error,"Impossible year in Date (digits transposed, e.g. 2062 for 2026)",Year taken from Year column; confirmed by Load_Timestamp,error,30
+train.csv,Missing value,Missing units or row also listed in stockout file,Units_Sold = Shipped_Units from inventory_stockouts.csv,error,27

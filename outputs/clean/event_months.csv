@@ -1,0 +1,150 @@
+Event_ID,Date,Share_Of_Month,Event_Type,Scope_Type,Scope_Value,Scope_Customer,Scope_Region,Scope_Family,Scope_Channel,Description,In_Forecast_Window
+EV-001,2019-01,1.0,Price Change,Global,All,,,,,Annual list-price increase of about 2.0% effective 1 January,False
+EV-002,2019-02,0.3571,Holiday,Region,Asia Pacific,,Asia Pacific,,,Lunar New Year holiday period,False
+EV-003,2019-05,0.8387,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,False
+EV-003,2019-06,0.1333,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,False
+EV-004,2019-07,1.0,Holiday,Region,North America,,North America,,,North American summer retooling weeks,False
+EV-005,2019-08,1.0,Holiday,Region,Europe,,Europe,,,European summer plant shutdowns,False
+EV-006,2019-10,1.0,Corporate,Global,All,,,,,Celeris rebrands product catalogue,False
+EV-007,2020-01,1.0,Price Change,Global,All,,,,,Annual list-price increase of about 2.0% effective 1 January,False
+EV-008,2020-01,0.2258,Holiday,Region,Asia Pacific,,Asia Pacific,,,Lunar New Year holiday period,False
+EV-008,2020-02,0.1034,Holiday,Region,Asia Pacific,,Asia Pacific,,,Lunar New Year holiday period,False
+EV-009,2020-02,1.0,Disruption,Region,Asia Pacific,,Asia Pacific,,,COVID-19 lockdowns and plant closures,False
+EV-009,2020-03,1.0,Disruption,Region,Asia Pacific,,Asia Pacific,,,COVID-19 lockdowns and plant closures,False
+EV-010,2020-03,1.0,Disruption,Region,Europe,,Europe,,,COVID-19 lockdowns and plant closures,False
+EV-010,2020-04,1.0,Disruption,Region,Europe,,Europe,,,COVID-19 lockdowns and plant closures,False
+EV-010,2020-05,1.0,Disruption,Region,Europe,,Europe,,,COVID-19 lockdowns and plant closures,False
+EV-011,2020-04,1.0,Disruption,Region,India,,India,,,COVID-19 lockdowns and plant closures,False
+EV-011,2020-05,1.0,Disruption,Region,India,,India,,,COVID-19 lockdowns and plant closures,False
+EV-011,2020-06,1.0,Disruption,Region,India,,India,,,COVID-19 lockdowns and plant closures,False
+EV-012,2020-04,1.0,Disruption,Region,Latin America,,Latin America,,,COVID-19 lockdowns and plant closures,False
+EV-012,2020-05,1.0,Disruption,Region,Latin America,,Latin America,,,COVID-19 lockdowns and plant closures,False
+EV-012,2020-06,1.0,Disruption,Region,Latin America,,Latin America,,,COVID-19 lockdowns and plant closures,False
+EV-013,2020-04,1.0,Disruption,Region,North America,,North America,,,COVID-19 lockdowns and plant closures,False
+EV-013,2020-05,1.0,Disruption,Region,North America,,North America,,,COVID-19 lockdowns and plant closures,False
+EV-013,2020-06,1.0,Disruption,Region,North America,,North America,,,COVID-19 lockdowns and plant closures,False
+EV-014,2020-04,0.2333,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,False
+EV-014,2020-05,0.7419,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,False
+EV-015,2020-07,1.0,Holiday,Region,North America,,North America,,,North American summer retooling weeks,False
+EV-016,2020-08,1.0,Holiday,Region,Europe,,Europe,,,European summer plant shutdowns,False
+EV-017,2021-01,1.0,Price Change,Global,All,,,,,Annual list-price increase of about 2.5% effective 1 January,False
+EV-018,2021-02,0.3571,Holiday,Region,Asia Pacific,,Asia Pacific,,,Lunar New Year holiday period,False
+EV-019,2021-03,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2021-04,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2021-05,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2021-06,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2021-07,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2021-08,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2021-09,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2021-10,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2021-11,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2021-12,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2022-01,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2022-02,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2022-03,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2022-04,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2022-05,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2022-06,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2022-07,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2022-08,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-019,2022-09,1.0,Supply Constraint,Product_Family,Electrical Assemblies,,,Electrical Assemblies,,Global semiconductor shortage - Celeris shipments allocated below customer demand,False
+EV-020,2021-04,0.6,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,False
+EV-020,2021-05,0.3871,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,False
+EV-021,2021-07,1.0,Holiday,Region,North America,,North America,,,North American summer retooling weeks,False
+EV-022,2021-08,1.0,Holiday,Region,Europe,,Europe,,,European summer plant shutdowns,False
+EV-023,2022-01,1.0,Price Change,Global,All,,,,,Annual list-price increase of about 5.0% effective 1 January,False
+EV-024,2022-01,1.0,Market Entry,Region,Middle East & Africa,,Middle East & Africa,,,Celeris opens Middle East & Africa sales region,False
+EV-025,2022-02,0.3571,Holiday,Region,Asia Pacific,,Asia Pacific,,,Lunar New Year holiday period,False
+EV-026,2022-04,0.9667,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,False
+EV-026,2022-05,0.0323,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,False
+EV-027,2022-07,1.0,Price Change,Global,All,,,,,Temporary 6% raw-material surcharge on all invoices,False
+EV-027,2022-08,1.0,Price Change,Global,All,,,,,Temporary 6% raw-material surcharge on all invoices,False
+EV-027,2022-09,1.0,Price Change,Global,All,,,,,Temporary 6% raw-material surcharge on all invoices,False
+EV-027,2022-10,1.0,Price Change,Global,All,,,,,Temporary 6% raw-material surcharge on all invoices,False
+EV-027,2022-11,1.0,Price Change,Global,All,,,,,Temporary 6% raw-material surcharge on all invoices,False
+EV-027,2022-12,1.0,Price Change,Global,All,,,,,Temporary 6% raw-material surcharge on all invoices,False
+EV-028,2022-07,1.0,Holiday,Region,North America,,North America,,,North American summer retooling weeks,False
+EV-029,2022-08,1.0,Holiday,Region,Europe,,Europe,,,European summer plant shutdowns,False
+EV-030,2022-11,1.0,Announcement,Global,All,,,,,2023 price increase (about 9%) announced to customers on 15 November 2022,False
+EV-031,2023-01,1.0,Price Change,Global,All,,,,,Annual list-price increase of about 9.0% effective 1 January,False
+EV-032,2023-01,0.3226,Holiday,Region,Asia Pacific,,Asia Pacific,,,Lunar New Year holiday period,False
+EV-033,2023-03,1.0,System,Region,Latin America,,Latin America,,,ERP migration in Latin America - some transactions were not migrated,False
+EV-033,2023-04,1.0,System,Region,Latin America,,Latin America,,,ERP migration in Latin America - some transactions were not migrated,False
+EV-033,2023-05,1.0,System,Region,Latin America,,Latin America,,,ERP migration in Latin America - some transactions were not migrated,False
+EV-034,2023-03,0.2903,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,False
+EV-034,2023-04,0.7,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,False
+EV-035,2023-07,1.0,Corporate,Region,Asia Pacific,,Asia Pacific,,,New regional sales director appointed,False
+EV-036,2023-07,1.0,Holiday,Region,North America,,North America,,,North American summer retooling weeks,False
+EV-037,2023-08,1.0,Holiday,Region,Europe,,Europe,,,European summer plant shutdowns,False
+EV-038,2023-10,1.0,Customer Event,Customer,Nexon Motor Group | Europe,Nexon Motor Group,Europe,,,Labour strike at Nexon Motor Group European assembly plants,False
+EV-038,2023-11,1.0,Customer Event,Customer,Nexon Motor Group | Europe,Nexon Motor Group,Europe,,,Labour strike at Nexon Motor Group European assembly plants,False
+EV-039,2024-01,1.0,Logistics,Channel,Export,,,,Export,Red Sea shipping disruption delays export shipments to Europe and MEA,False
+EV-039,2024-02,1.0,Logistics,Channel,Export,,,,Export,Red Sea shipping disruption delays export shipments to Europe and MEA,False
+EV-039,2024-03,1.0,Logistics,Channel,Export,,,,Export,Red Sea shipping disruption delays export shipments to Europe and MEA,False
+EV-040,2024-01,1.0,Price Change,Global,All,,,,,Annual list-price increase of about 4.5% effective 1 January,False
+EV-041,2024-02,0.3448,Holiday,Region,Asia Pacific,,Asia Pacific,,,Lunar New Year holiday period,False
+EV-042,2024-03,0.6774,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,False
+EV-042,2024-04,0.3,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,False
+EV-043,2024-04,1.0,Marketing,Global,All,,,,,Hannover Messe trade fair participation,False
+EV-044,2024-07,1.0,Holiday,Region,North America,,North America,,,North American summer retooling weeks,False
+EV-045,2024-08,1.0,Holiday,Region,Europe,,Europe,,,European summer plant shutdowns,False
+EV-046,2025-01,1.0,Price Change,Global,All,,,,,Annual list-price increase of about 3.7% effective 1 January,False
+EV-047,2025-01,0.0968,Holiday,Region,Asia Pacific,,Asia Pacific,,,Lunar New Year holiday period,False
+EV-047,2025-02,0.25,Holiday,Region,Asia Pacific,,Asia Pacific,,,Lunar New Year holiday period,False
+EV-048,2025-02,1.0,System,Global,All,,,,,CRM platform upgrade,False
+EV-049,2025-03,0.9677,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,False
+EV-050,2025-07,1.0,Holiday,Region,North America,,North America,,,North American summer retooling weeks,False
+EV-051,2025-08,1.0,Holiday,Region,Europe,,Europe,,,European summer plant shutdowns,False
+EV-052,2025-09,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),False
+EV-052,2025-10,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),False
+EV-052,2025-11,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),False
+EV-052,2025-12,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),False
+EV-052,2026-01,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),False
+EV-052,2026-02,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),False
+EV-052,2026-03,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),False
+EV-052,2026-04,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),False
+EV-052,2026-05,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),False
+EV-052,2026-06,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),False
+EV-052,2026-07,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),False
+EV-052,2026-08,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),False
+EV-052,2026-09,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),False
+EV-052,2026-10,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),False
+EV-052,2026-11,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2026-12,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2027-01,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2027-02,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2027-03,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2027-04,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2027-05,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2027-06,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2027-07,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2027-08,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2027-09,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2027-10,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2027-11,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2027-12,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2028-01,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2028-02,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2028-03,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2028-04,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-052,2028-05,1.0,Customer Event,Customer,Helios Auto Parts | India,Helios Auto Parts,India,,,Helios Auto Parts commissions second Indian assembly line (permanent capacity increase),True
+EV-053,2026-01,1.0,Price Change,Global,All,,,,,Annual list-price increase of about 3.7% effective 1 January,False
+EV-054,2026-02,0.3571,Holiday,Region,Asia Pacific,,Asia Pacific,,,Lunar New Year holiday period,False
+EV-055,2026-02,0.3929,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,False
+EV-055,2026-03,0.6129,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,False
+EV-056,2026-07,1.0,Holiday,Region,North America,,North America,,,North American summer retooling weeks,False
+EV-057,2026-08,1.0,Holiday,Region,Europe,,Europe,,,European summer plant shutdowns,False
+EV-058,2026-09,1.0,Marketing,Region,India,,India,,,"Dealer conference, Pune",False
+EV-059,2027-01,1.0,Price Change,Global,All,,,,,Annual list-price increase of about 4.5% effective 1 January,True
+EV-060,2027-02,0.3571,Holiday,Region,Asia Pacific,,Asia Pacific,,,Lunar New Year holiday period,True
+EV-061,2027-02,0.75,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,True
+EV-061,2027-03,0.2903,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,True
+EV-062,2027-07,1.0,Customer Event,Customer,Orion Driveline | North America,Orion Driveline,North America,,,Planned retooling shutdown at Orion Driveline North American plants,True
+EV-062,2027-08,1.0,Customer Event,Customer,Orion Driveline | North America,Orion Driveline,North America,,,Planned retooling shutdown at Orion Driveline North American plants,True
+EV-063,2027-07,1.0,Holiday,Region,North America,,North America,,,North American summer retooling weeks,True
+EV-064,2027-08,1.0,Holiday,Region,Europe,,Europe,,,European summer plant shutdowns,True
+EV-065,2028-01,1.0,Price Change,Global,All,,,,,Annual list-price increase of about 4.0% effective 1 January,True
+EV-066,2028-01,0.1935,Holiday,Region,Asia Pacific,,Asia Pacific,,,Lunar New Year holiday period,True
+EV-066,2028-02,0.1379,Holiday,Region,Asia Pacific,,Asia Pacific,,,Lunar New Year holiday period,True
+EV-067,2028-01,0.129,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,True
+EV-067,2028-02,0.8966,Holiday,Region,Middle East & Africa,,Middle East & Africa,,,Ramadan,True

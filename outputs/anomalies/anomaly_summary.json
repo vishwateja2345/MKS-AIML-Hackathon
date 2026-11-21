@@ -1,0 +1,286 @@
+{
+  "by_type": [
+    {
+      "Category": "Data error",
+      "Type": "Units_Sold blank but revenue present",
+      "Is_Error": true,
+      "Count": 2545
+    },
+    {
+      "Category": "Data error",
+      "Type": "Record_ID loaded twice with different values",
+      "Is_Error": true,
+      "Count": 667
+    },
+    {
+      "Category": "Data error",
+      "Type": "Units_Sold blank or '-' on a zero-order row (price 0, revenue 0)",
+      "Is_Error": true,
+      "Count": 667
+    },
+    {
+      "Category": "Data error",
+      "Type": "Unit price recorded in cents (x100)",
+      "Is_Error": true,
+      "Count": 614
+    },
+    {
+      "Category": "Data error",
+      "Type": "Unit price in EUR, not USD (x0.89; Europe Jan-Mar 2022)",
+      "Is_Error": true,
+      "Count": 498
+    },
+    {
+      "Category": "Data error",
+      "Type": "Negative Units_Sold",
+      "Is_Error": true,
+      "Count": 491
+    },
+    {
+      "Category": "Data error",
+      "Type": "Revenue_USD off by a power of ten (units consistent with series)",
+      "Is_Error": true,
+      "Count": 427
+    },
+    {
+      "Category": "Data error",
+      "Type": "Units recorded in packs of 10 (price x10, units /10; India Jul-Dec 2021)",
+      "Is_Error": true,
+      "Count": 385
+    },
+    {
+      "Category": "Data error",
+      "Type": "Units_Sold off by a power of ten (revenue consistent with list price)",
+      "Is_Error": true,
+      "Count": 366
+    },
+    {
+      "Category": "Data error",
+      "Type": "Zero unit price on a shipped row",
+      "Is_Error": true,
+      "Count": 295
+    },
+    {
+      "Category": "Lifecycle",
+      "Type": "EOL (Discontinued)",
+      "Is_Error": false,
+      "Count": 6
+    },
+    {
+      "Category": "Lifecycle",
+      "Type": "EOL (EOL Announced)",
+      "Is_Error": false,
+      "Count": 3
+    },
+    {
+      "Category": "Lifecycle",
+      "Type": "Planned launch (no history)",
+      "Is_Error": false,
+      "Count": 3
+    },
+    {
+      "Category": "Master data",
+      "Type": "Business unit contradicts transactions",
+      "Is_Error": true,
+      "Count": 1
+    },
+    {
+      "Category": "Master data",
+      "Type": "Transactions before Launch_Date",
+      "Is_Error": true,
+      "Count": 1
+    },
+    {
+      "Category": "Real demand",
+      "Type": "Event-driven dip",
+      "Is_Error": false,
+      "Count": 2184
+    },
+    {
+      "Category": "Real demand",
+      "Type": "One-off / bulk order",
+      "Is_Error": false,
+      "Count": 342
+    },
+    {
+      "Category": "Real demand",
+      "Type": "Pre-buy ahead of 9% price rise",
+      "Is_Error": false,
+      "Count": 10
+    },
+    {
+      "Category": "Real demand",
+      "Type": "Disruption (region level)",
+      "Is_Error": false,
+      "Count": 5
+    },
+    {
+      "Category": "Real demand",
+      "Type": "Customer event (strike)",
+      "Is_Error": false,
+      "Count": 1
+    },
+    {
+      "Category": "Real demand",
+      "Type": "Pre-buy before price increase",
+      "Is_Error": false,
+      "Count": 1
+    },
+    {
+      "Category": "Structural change",
+      "Type": "Ordering-cycle change",
+      "Is_Error": false,
+      "Count": 89
+    },
+    {
+      "Category": "Structural change",
+      "Type": "Customer switch",
+      "Is_Error": false,
+      "Count": 23
+    },
+    {
+      "Category": "Structural change",
+      "Type": "Lost account",
+      "Is_Error": false,
+      "Count": 16
+    },
+    {
+      "Category": "Structural change",
+      "Type": "Level shift (capacity increase)",
+      "Is_Error": false,
+      "Count": 1
+    },
+    {
+      "Category": "Structural change",
+      "Type": "New region (market entry)",
+      "Is_Error": false,
+      "Count": 1
+    },
+    {
+      "Category": "Supply constraint",
+      "Type": "Stockout (recorded)",
+      "Is_Error": false,
+      "Count": 5830
+    },
+    {
+      "Category": "Supply constraint",
+      "Type": "Stockout (inferred, not in stockout file)",
+      "Is_Error": false,
+      "Count": 1067
+    },
+    {
+      "Category": "Supply constraint",
+      "Type": "Backorder catch-up",
+      "Is_Error": false,
+      "Count": 1048
+    },
+    {
+      "Category": "Unexplained",
+      "Type": "Unexplained dip",
+      "Is_Error": false,
+      "Count": 1099
+    }
+  ],
+  "by_category": {
+    "Data error": 7203,
+    "Data gap": 1314,
+    "Lifecycle": 12,
+    "Master data": 2,
+    "Real demand": 2543,
+    "Structural change": 130,
+    "Supply constraint": 7945,
+    "Unexplained": 1099
+  },
+  "errors_vs_real": {
+    "errors": 8519,
+    "real_or_structural": 11729
+  },
+  "shipped_units_total": 11724842.0,
+  "unconstrained_units_total": 11820690.0,
+  "lost_units_recorded": 81827.0,
+  "lost_units_inferred": 14404.0,
+  "ordering_cycles": {
+    "monthly": 2293,
+    "bi-monthly": 550,
+    "quarterly": 240
+  },
+  "cycle_last_12m": {
+    "monthly": 2299,
+    "bi-monthly": 526,
+    "quarterly": 242,
+    "sporadic": 16
+  },
+  "intermittency_classes": {
+    "Smooth": 2210,
+    "Intermittent": 770,
+    "Erratic": 89,
+    "Lumpy": 14
+  },
+  "lost_accounts": 16,
+  "customer_switches": 23,
+  "series_with_cycle_change": 63,
+  "calibration": {
+    "recorded_stockout_months": 5830,
+    "backorder_catch_up_months": 1048,
+    "chip_shortage": {
+      "listed_share_of_window_months": 0.6905714743076676,
+      "inferred_months": 1067,
+      "listed_shipped_over_ref_median": 0.7811272091589831,
+      "unlisted_shipped_over_ref_median": 0.7374738021654564,
+      "requested_over_ref_by_month": {
+        "2021-03": 1.197,
+        "2021-04": 1.242,
+        "2021-05": 1.295,
+        "2021-06": 1.29,
+        "2021-07": 1.324,
+        "2021-08": 1.061,
+        "2021-09": 1.316,
+        "2021-10": 1.192,
+        "2021-11": 1.214,
+        "2021-12": 1.041,
+        "2022-01": 0.858,
+        "2022-02": 0.836,
+        "2022-03": 1.018,
+        "2022-04": 1.029,
+        "2022-05": 1.108,
+        "2022-06": 0.936,
+        "2022-07": 0.917,
+        "2022-08": 0.892,
+        "2022-09": 1.016
+      },
+      "fill_rate_by_month": {
+        "2021-03": 0.897,
+        "2021-04": 0.82,
+        "2021-05": 0.76,
+        "2021-06": 0.716,
+        "2021-07": 0.62,
+        "2021-08": 0.535,
+        "2021-09": 0.481,
+        "2021-10": 0.484,
+        "2021-11": 0.495,
+        "2021-12": 0.51,
+        "2022-01": 0.533,
+        "2022-02": 0.54,
+        "2022-03": 0.57,
+        "2022-04": 0.62,
+        "2022-05": 0.694,
+        "2022-06": 0.751,
+        "2022-07": 0.802,
+        "2022-08": 0.846,
+        "2022-09": 0.905
+      }
+    },
+    "helios_india_step": 0.21400574482783696,
+    "nexon_strike_ratio": 0.24721048640450655,
+    "prebuy_index": {
+      "2022-09": 1.028,
+      "2022-10": 1.023,
+      "2022-11": 1.046,
+      "2022-12": 1.196,
+      "2023-01": 0.892,
+      "2023-02": 0.956,
+      "2023-03": 0.953
+    }
+  },
+  "runtime_s": 10.7
+}

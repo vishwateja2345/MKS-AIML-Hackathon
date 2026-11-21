@@ -1,0 +1,527 @@
+{
+  "generated_by": "celeris.cleaning",
+  "files": {
+    "train.csv": {
+      "before": {
+        "rows": 248248,
+        "columns": 15,
+        "blank_cells": {
+          "Product_Family": 1252,
+          "SKU_Description": 996,
+          "Region": 745,
+          "Units_Sold": 3362,
+          "Revenue_USD": 383
+        },
+        "distinct_values": {
+          "Date": 667,
+          "SKU_ID": 2659,
+          "Region": 31,
+          "Sales_Channel": 17,
+          "Customer_Name": 220,
+          "Product_Family": 8,
+          "Business_Unit": 5,
+          "SKU_Description": 599
+        }
+      },
+      "after": {
+        "rows": 244592,
+        "columns": 21,
+        "blank_cells": {
+          "Units_Sold": 331,
+          "Revenue_USD": 331,
+          "Price_Flag": 242800,
+          "DQ_Issues": 224889,
+          "Record_ID": 26,
+          "Load_Timestamp": 26,
+          "Load_Lag_Months": 26
+        },
+        "distinct_values": {
+          "Date": 94,
+          "SKU_ID": 598,
+          "Region": 6,
+          "Sales_Channel": 4,
+          "Customer_Name": 12,
+          "Product_Family": 7,
+          "Business_Unit": 5,
+          "SKU_Description": 598
+        }
+      }
+    },
+    "sku_master.csv": {
+      "before": {
+        "rows": 601,
+        "columns": 10,
+        "blank_cells": {
+          "EOL_Date": 592,
+          "Replaces_SKU": 592
+        },
+        "distinct_values": {}
+      },
+      "after": {
+        "rows": 601,
+        "columns": 14,
+        "blank_cells": {
+          "EOL_Date": 592,
+          "Replaces_SKU": 592,
+          "Effective_EOL": 592,
+          "First_Sale": 3,
+          "Last_Sale": 3
+        },
+        "distinct_values": {}
+      }
+    },
+    "macro_indicators.csv": {
+      "before": {
+        "rows": 114,
+        "columns": 11,
+        "blank_cells": {
+          "Vehicle_Inventory_Days": 1,
+          "New_Vehicle_Orders_Index": 1,
+          "Industrial_Util_Rate_Pct": 1,
+          "Fuel_Price_Index": 1,
+          "EV_Adoption_Index": 1
+        },
+        "distinct_values": {}
+      },
+      "after": {
+        "rows": 113,
+        "columns": 12,
+        "blank_cells": {},
+        "distinct_values": {}
+      }
+    },
+    "inventory_stockouts.csv": {
+      "before": {
+        "rows": 5830,
+        "columns": 11,
+        "blank_cells": {},
+        "distinct_values": {}
+      },
+      "after": {
+        "rows": 5830,
+        "columns": 17,
+        "blank_cells": {
+          "Fill_Rate_Pct": 825
+        },
+        "distinct_values": {}
+      }
+    },
+    "events_calendar.csv": {
+      "before": {
+        "rows": 68,
+        "columns": 7,
+        "blank_cells": {
+          "End_Date": 1
+        },
+        "distinct_values": {}
+      },
+      "after": {
+        "rows": 68,
+        "columns": 14,
+        "blank_cells": {
+          "End_Date": 1,
+          "End_Month": 1,
+          "Scope_Customer": 65,
+          "Scope_Region": 17,
+          "Scope_Family": 67,
+          "Scope_Channel": 67
+        },
+        "distinct_values": {}
+      }
+    }
+  },
+  "quality_before_after": {
+    "revenue_reconciliation_rate_before": 0.9790693177789952,
+    "revenue_reconciliation_rate_after": 1.0,
+    "negative_units_before": 497,
+    "negative_units_after": 0,
+    "blank_units_before": 3580,
+    "blank_units_after": 331,
+    "duplicate_record_ids_before": 3682,
+    "duplicate_record_ids_after": 0,
+    "region_labels_before": 31,
+    "region_labels_after": 6,
+    "channel_labels_before": 17,
+    "channel_labels_after": 4,
+    "customer_labels_before": 220,
+    "customer_labels_after": 12,
+    "sku_labels_before": 2659,
+    "sku_labels_after": 598,
+    "date_labels_before": 667,
+    "date_labels_after": 94,
+    "rows_before": 248248,
+    "observed_rows_after": 244592,
+    "panel_rows_after": 245548,
+    "record_id_gaps": 982
+  },
+  "issues_by_file": {
+    "events_calendar.csv": 1,
+    "inventory_stockouts.csv": 1591,
+    "macro_indicators.csv": 19,
+    "sku_master.csv": 2,
+    "train.csv": 40606
+  },
+  "issues_by_category": {
+    "Duplicate": 3683,
+    "Format": 13548,
+    "Label": 12255,
+    "Missing row": 982,
+    "Missing value": 6572,
+    "Reconciliation": 2485,
+    "Reference data": 2,
+    "Value error": 2692
+  },
+  "issues": [
+    {
+      "File": "events_calendar.csv",
+      "Category": "Missing value",
+      "Issue_Type": "Open-ended event (blank End_Date)",
+      "Action": "Treated as permanent from Start_Date",
+      "Severity": "info",
+      "Rows_Affected": 1
+    },
+    {
+      "File": "inventory_stockouts.csv",
+      "Category": "Reconciliation",
+      "Issue_Type": "Fill_Rate_Pct reported although nothing was requested or carried in",
+      "Action": "Fill rate set to blank (undefined); month treated as zero demand",
+      "Severity": "warning",
+      "Rows_Affected": 825
+    },
+    {
+      "File": "inventory_stockouts.csv",
+      "Category": "Reconciliation",
+      "Issue_Type": "Fill_Rate_Pct does not reconcile with Shipped / (Requested + Carried_In)",
+      "Action": "Recomputed from units",
+      "Severity": "error",
+      "Rows_Affected": 766
+    },
+    {
+      "File": "macro_indicators.csv",
+      "Category": "Value error",
+      "Issue_Type": "Auto_Production_YoY_Pct stored as a fraction, not percent",
+      "Action": "Multiplied by 100",
+      "Severity": "error",
+      "Rows_Affected": 12
+    },
+    {
+      "File": "macro_indicators.csv",
+      "Category": "Duplicate",
+      "Issue_Type": "Duplicate month with conflicting values",
+      "Action": "Kept the row consistent with neighbouring months",
+      "Severity": "error",
+      "Rows_Affected": 1
+    },
+    {
+      "File": "macro_indicators.csv",
+      "Category": "Missing value",
+      "Issue_Type": "Missing value in EV_Adoption_Index",
+      "Action": "Linear interpolation",
+      "Severity": "error",
+      "Rows_Affected": 1
+    },
+    {
+      "File": "macro_indicators.csv",
+      "Category": "Missing value",
+      "Issue_Type": "Missing value in Fuel_Price_Index",
+      "Action": "Linear interpolation",
+      "Severity": "error",
+      "Rows_Affected": 1
+    },
+    {
+      "File": "macro_indicators.csv",
+      "Category": "Missing value",
+      "Issue_Type": "Missing value in Industrial_Util_Rate_Pct",
+      "Action": "Linear interpolation",
+      "Severity": "error",
+      "Rows_Affected": 1
+    },
+    {
+      "File": "macro_indicators.csv",
+      "Category": "Missing value",
+      "Issue_Type": "Missing value in New_Vehicle_Orders_Index",
+      "Action": "Linear interpolation",
+      "Severity": "error",
+      "Rows_Affected": 1
+    },
+    {
+      "File": "macro_indicators.csv",
+      "Category": "Missing value",
+      "Issue_Type": "Missing value in Vehicle_Inventory_Days",
+      "Action": "Linear interpolation",
+      "Severity": "error",
+      "Rows_Affected": 1
+    },
+    {
+      "File": "macro_indicators.csv",
+      "Category": "Value error",
+      "Issue_Type": "ISM_Manufacturing_PMI decimal-shift error (x0.1)",
+      "Action": "Rescaled by a power of ten",
+      "Severity": "error",
+      "Rows_Affected": 1
+    },
+    {
+      "File": "sku_master.csv",
+      "Category": "Reference data",
+      "Issue_Type": "Business_Unit contradicts transactions (each family belongs to one BU)",
+      "Action": "Replaced with the BU used in every transaction of the family",
+      "Severity": "error",
+      "Rows_Affected": 1
+    },
+    {
+      "File": "sku_master.csv",
+      "Category": "Reference data",
+      "Issue_Type": "Transactions before master Launch_Date",
+      "Action": "Effective launch = first transaction month (transactions kept)",
+      "Severity": "error",
+      "Rows_Affected": 1
+    },
+    {
+      "File": "train.csv",
+      "Category": "Format",
+      "Issue_Type": "Non-standard Date format",
+      "Action": "Parsed to YYYY-MM",
+      "Severity": "error",
+      "Rows_Affected": 9821
+    },
+    {
+      "File": "train.csv",
+      "Category": "Label",
+      "Issue_Type": "Region label variant",
+      "Action": "Mapped to one of 6 regions",
+      "Severity": "error",
+      "Rows_Affected": 6117
+    },
+    {
+      "File": "train.csv",
+      "Category": "Format",
+      "Issue_Type": "SKU_ID format (case, separator, padding, spaces)",
+      "Action": "Standardised to FAM-NNN",
+      "Severity": "error",
+      "Rows_Affected": 3683
+    },
+    {
+      "File": "train.csv",
+      "Category": "Label",
+      "Issue_Type": "Sales_Channel label variant",
+      "Action": "Mapped to one of 4 channels",
+      "Severity": "error",
+      "Rows_Affected": 3683
+    },
+    {
+      "File": "train.csv",
+      "Category": "Duplicate",
+      "Issue_Type": "Exact duplicate row (same Record_ID, values and Load_Timestamp)",
+      "Action": "Extra copy dropped",
+      "Severity": "error",
+      "Rows_Affected": 2946
+    },
+    {
+      "File": "train.csv",
+      "Category": "Missing value",
+      "Issue_Type": "Units_Sold blank but revenue present",
+      "Action": "Units = Revenue / Unit price",
+      "Severity": "error",
+      "Rows_Affected": 2545
+    },
+    {
+      "File": "train.csv",
+      "Category": "Label",
+      "Issue_Type": "Customer_Name variant (case, spacing, 'Inc.', typo)",
+      "Action": "Matched to canonical customer",
+      "Severity": "error",
+      "Rows_Affected": 2455
+    },
+    {
+      "File": "train.csv",
+      "Category": "Missing value",
+      "Issue_Type": "Product_Family blank",
+      "Action": "Filled from SKU code / sku_master",
+      "Severity": "error",
+      "Rows_Affected": 1228
+    },
+    {
+      "File": "train.csv",
+      "Category": "Missing row",
+      "Issue_Type": "Month missing from the extract inside a SKU-region's active span",
+      "Action": "Added as an explicit missing row (not zero, rule 3)",
+      "Severity": "warning",
+      "Rows_Affected": 982
+    },
+    {
+      "File": "train.csv",
+      "Category": "Missing value",
+      "Issue_Type": "SKU_Description blank",
+      "Action": "Filled from sku_master",
+      "Severity": "error",
+      "Rows_Affected": 982
+    },
+    {
+      "File": "train.csv",
+      "Category": "Missing value",
+      "Issue_Type": "Region blank",
+      "Action": "Recovered from Record_ID sequence",
+      "Severity": "error",
+      "Rows_Affected": 737
+    },
+    {
+      "File": "train.csv",
+      "Category": "Duplicate",
+      "Issue_Type": "Record_ID loaded twice with different values",
+      "Action": "Kept the row with the latest Load_Timestamp (rule 2)",
+      "Severity": "error",
+      "Rows_Affected": 736
+    },
+    {
+      "File": "train.csv",
+      "Category": "Missing value",
+      "Issue_Type": "Units_Sold blank or '-' on a zero-order row (price 0, revenue 0)",
+      "Action": "Set to 0 (every zero-order row in the file carries price 0)",
+      "Severity": "error",
+      "Rows_Affected": 667
+    },
+    {
+      "File": "train.csv",
+      "Category": "Value error",
+      "Issue_Type": "Unit price recorded in cents (x100)",
+      "Action": "Set to SKU list price",
+      "Severity": "error",
+      "Rows_Affected": 614
+    },
+    {
+      "File": "train.csv",
+      "Category": "Value error",
+      "Issue_Type": "Unit price in EUR, not USD (x0.89; Europe Jan-Mar 2022)",
+      "Action": "Set to USD list price",
+      "Severity": "error",
+      "Rows_Affected": 498
+    },
+    {
+      "File": "train.csv",
+      "Category": "Value error",
+      "Issue_Type": "Negative Units_Sold",
+      "Action": "Sign flipped (magnitude matches the series level)",
+      "Severity": "error",
+      "Rows_Affected": 491
+    },
+    {
+      "File": "train.csv",
+      "Category": "Reconciliation",
+      "Issue_Type": "Revenue_USD off by a power of ten (units consistent with series)",
+      "Action": "Revenue = Units x Unit price",
+      "Severity": "error",
+      "Rows_Affected": 427
+    },
+    {
+      "File": "train.csv",
+      "Category": "Value error",
+      "Issue_Type": "Units recorded in packs of 10 (price x10, units /10; India Jul-Dec 2021)",
+      "Action": "Units x10 (exact Shipped_Units where in stockout file); price set to list price",
+      "Severity": "error",
+      "Rows_Affected": 385
+    },
+    {
+      "File": "train.csv",
+      "Category": "Value error",
+      "Issue_Type": "Units_Sold off by a power of ten (revenue consistent with list price)",
+      "Action": "Units = Revenue / Unit price",
+      "Severity": "error",
+      "Rows_Affected": 366
+    },
+    {
+      "File": "train.csv",
+      "Category": "Missing value",
+      "Issue_Type": "Units_Sold blank and not recoverable",
+      "Action": "Kept as missing (not zero, rule 3); excluded from training targets",
+      "Severity": "warning",
+      "Rows_Affected": 332
+    },
+    {
+      "File": "train.csv",
+      "Category": "Value error",
+      "Issue_Type": "Zero unit price on a shipped row",
+      "Action": "Set to SKU list price",
+      "Severity": "error",
+      "Rows_Affected": 295
+    },
+    {
+      "File": "train.csv",
+      "Category": "Reconciliation",
+      "Issue_Type": "Month disagrees with Date",
+      "Action": "Recomputed from Date (rule 1)",
+      "Severity": "error",
+      "Rows_Affected": 246
+    },
+    {
+      "File": "train.csv",
+      "Category": "Reconciliation",
+      "Issue_Type": "Revenue_USD != Units_Sold x Unit_Price_USD",
+      "Action": "Revenue recomputed",
+      "Severity": "error",
+      "Rows_Affected": 184
+    },
+    {
+      "File": "train.csv",
+      "Category": "Missing value",
+      "Issue_Type": "Revenue_USD blank",
+      "Action": "Revenue recomputed",
+      "Severity": "error",
+      "Rows_Affected": 48
+    },
+    {
+      "File": "train.csv",
+      "Category": "Format",
+      "Issue_Type": "Units_Sold with thousands separator",
+      "Action": "Parsed as a number, then checked against revenue",
+      "Severity": "warning",
+      "Rows_Affected": 44
+    },
+    {
+      "File": "train.csv",
+      "Category": "Reconciliation",
+      "Issue_Type": "Units_Sold contradicts Shipped_Units in stockout file",
+      "Action": "Units_Sold = Shipped_Units (stockout file is the shipment record)",
+      "Severity": "error",
+      "Rows_Affected": 37
+    },
+    {
+      "File": "train.csv",
+      "Category": "Value error",
+      "Issue_Type": "Impossible year in Date (digits transposed, e.g. 2062 for 2026)",
+      "Action": "Year taken from Year column; confirmed by Load_Timestamp",
+      "Severity": "error",
+      "Rows_Affected": 30
+    },
+    {
+      "File": "train.csv",
+      "Category": "Missing value",
+      "Issue_Type": "Missing units or row also listed in stockout file",
+      "Action": "Units_Sold = Shipped_Units from inventory_stockouts.csv",
+      "Severity": "error",
+      "Rows_Affected": 27
+    }
+  ],
+  "checks": {
+    "one_row_per_date_sku_region": true,
+    "dates_standard_YYYY_MM": true,
+    "date_range": [
+      "2019-01",
+      "2026-10"
+    ],
+    "regions_canonical": true,
+    "channels_canonical": true,
+    "customers_canonical": true,
+    "skus_in_master": true,
+    "no_negative_units": true,
+    "units_integer": true,
+    "revenue_reconciles": true,
+    "one_list_price_per_sku_year": true,
+    "no_sales_after_eol": true,
+    "no_sales_before_effective_launch": true,
+    "stockout_shipped_matches_history": true,
+    "missing_unit_cells": 1287,
+    "missing_rows_added": 956,
+    "series": 3083
+  },
+  "runtime_s": 17.9
+}
