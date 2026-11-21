@@ -1,0 +1,195 @@
+1
+00:00:00,805 --> 00:00:07,042
+Celeris sells about six hundred SKUs, in seven families, to customers in six regions.
+
+2
+00:00:07,292 --> 00:00:18,499
+The task: forecast monthly demand from November twenty twenty-six to May twenty twenty-eight, from a messy ERP extract, and give planners a dashboard they can act on.
+
+3
+00:00:18,749 --> 00:00:19,893
+This is what we built.
+
+4
+00:00:21,627 --> 00:00:24,206
+Five findings shaped the solution.
+
+5
+00:00:24,456 --> 00:00:32,525
+First, record IDs run in order, which recovered every blank region and exposed nine hundred eighty-two missing months.
+
+6
+00:00:32,775 --> 00:00:39,850
+Second, every error type follows an exact pattern, so revenue now reconciles on every row.
+
+7
+00:00:40,100 --> 00:00:45,564
+Third, the stockout file is incomplete, so we estimated the demand it hides.
+
+8
+00:00:45,814 --> 00:00:49,934
+Fourth, customers order on cycles that repeat every year.
+
+9
+00:00:50,184 --> 00:00:57,335
+Fifth, demand follows the industrial cycle with a lead, and the indicator paths are known for the forecast window.
+
+10
+00:00:59,264 --> 00:01:07,313
+Celeris plans procurement and production from a monthly forecast for three thousand ninety-three SKU and region series.
+
+11
+00:01:07,563 --> 00:01:14,178
+This control tower puts the cleaned history, the anomalies and a nineteen month forecast on one timeline.
+
+12
+00:01:15,709 --> 00:01:20,819
+History runs from January twenty nineteen to October twenty twenty-six.
+
+13
+00:01:21,069 --> 00:01:26,538
+Demand with stockouts corrected sits above what was shipped during the chip shortage.
+
+14
+00:01:26,788 --> 00:01:31,415
+The hatched zone is the forecast, with its P10 to P90 range.
+
+15
+00:01:31,665 --> 00:01:35,478
+Hover any month for the numbers, or drag to zoom into a window.
+
+16
+00:01:38,122 --> 00:01:49,082
+The forecast is two point seven five million units over nineteen months, up two point two percent on the last nineteen, worth about two point four six billion dollars at list price.
+
+17
+00:01:50,598 --> 00:01:54,549
+Every series is one point, volume against outlook.
+
+18
+00:01:54,799 --> 00:01:59,316
+Sixty-five percent of them are forecast to grow over the next twelve months.
+
+19
+00:01:59,566 --> 00:02:03,466
+Click a point to filter, or hold shift and drag to select a group.
+
+20
+00:02:07,160 --> 00:02:08,261
+Data health.
+
+21
+00:02:08,511 --> 00:02:13,130
+Forty-one issue types and forty-two thousand rows were fixed or flagged.
+
+22
+00:02:13,380 --> 00:02:21,551
+Revenue now reconciles on every row, up from ninety-seven point nine percent, and missing months stay missing, never zero.
+
+23
+00:02:23,067 --> 00:02:26,972
+The anomaly monitor separates errors from real events.
+
+24
+00:02:27,222 --> 00:02:30,993
+Errors are fixed. Real events are kept and modelled.
+
+25
+00:02:31,243 --> 00:02:39,450
+On this electrical assemblies SKU, the chip shortage shows up as supply constraint flags, each with a reason and an action.
+
+26
+00:02:40,968 --> 00:02:52,735
+The demand explorer drills from family to SKU to region to customer with the shared filters, and shows seasonality, zero months and ordering cycles for whatever is in scope.
+
+27
+00:02:54,243 --> 00:02:56,337
+Stockouts and lost sales.
+
+28
+00:02:56,587 --> 00:03:00,836
+About ninety-six thousand units were asked for and never shipped.
+
+29
+00:03:01,086 --> 00:03:05,386
+Recorded months come from the stockout file, the rest are inferred.
+
+30
+00:03:06,906 --> 00:03:09,735
+Each family follows its own leading indicator.
+
+31
+00:03:09,985 --> 00:03:15,582
+Hydraulic systems follow the ISM purchasing managers index about three months ahead.
+
+32
+00:03:15,832 --> 00:03:19,826
+The scrubber slides an indicator against demand so you can see the lead.
+
+33
+00:03:21,353 --> 00:03:27,308
+The backtest scores five origins, each on a full nineteen month horizon, out of sample.
+
+34
+00:03:27,558 --> 00:03:36,970
+Error is twenty-five point three percent at SKU level, against thirty-six point seven for seasonal naive, and five point four percent at family level.
+
+35
+00:03:37,220 --> 00:03:41,618
+The P10 to P90 range covers eighty point seven percent of actuals.
+
+36
+00:03:43,135 --> 00:03:52,056
+The final forecast averages four models with equal weights: our LightGBM ensemble and three models from two independent solutions.
+
+37
+00:03:52,306 --> 00:03:56,680
+They make different errors, so the average beats each of them in every fold.
+
+38
+00:03:58,199 --> 00:04:01,691
+The what-if view shifts an indicator from a chosen month.
+
+39
+00:04:01,941 --> 00:04:09,592
+Drop the purchasing managers index by three points and the forecast moves through each family's measured sensitivity and lead.
+
+40
+00:04:11,115 --> 00:04:15,372
+Procurement plans to P90, which covers nine months in ten.
+
+41
+00:04:15,622 --> 00:04:23,373
+The safety buffer is about forty-seven percent above P50 at SKU level, and much smaller for the portfolio as a whole.
+
+42
+00:04:24,891 --> 00:04:34,157
+One hundred sixty-one series need a planner's judgement: lost accounts, large changes and known events, ranked by units at stake.
+
+43
+00:04:34,407 --> 00:04:37,751
+Open any row to see the series and mark it reviewed.
+
+44
+00:04:40,940 --> 00:04:46,645
+One command rebuilds everything, and this dashboard reads only the pipeline outputs.
+
+45
+00:04:46,895 --> 00:04:52,851
+Press control K to search any view, filter or SKU. There is a light theme too.
+
+46
+00:04:54,791 --> 00:04:57,266
+That is the Celeris control tower.
+
+47
+00:04:57,516 --> 00:05:04,882
+The final forecast cuts the error of the best baseline from thirty-six point seven to twenty-five point three percent.
+
+48
+00:05:05,132 --> 00:05:10,521
+One command rebuilds every output, and a hundred tests guard the business rules.
+
+49
+00:05:10,771 --> 00:05:11,406
+Thank you.
