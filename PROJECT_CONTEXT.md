@@ -70,7 +70,8 @@ root (see section 9).
 | Web control tower (12 views) | `web/`, `celeris/web.py`, `celeris/webdata.py` | Done |
 | Documents | `README.md`, `docs/` | Done |
 | Narrated demo video (5 min 15 s, 1080p) | `docs/demo/Celeris_Demo.mp4`, `.srt`, `VIDEO_SCRIPT.md` | Done |
-| Pitch deck (16 slides, pptx and pdf), offline dashboard, QA notes | workspace `PRESENTATION/` | Done, local only |
+| Pitch deck (16 slides) | `docs/presentation/Celeris_Demand_Control_Tower.pptx` and `.pdf` | Done |
+| Offline dashboard file, QA notes, talk track with answers to likely questions | workspace `PRESENTATION/` | Done, local only |
 | Submission package | workspace `SUBMISSION/celeris_control_tower.zip` | Done, rebuilt and verified by a rerun |
 | GitHub repository | section 11 | Pushed from branch `main` |
 
@@ -230,7 +231,8 @@ external/                  vendored Fable and Astra model code (do not edit)
 web/                       dashboard source (src/), compiled app (dist/), package files
 tests/                     cleaning, drivers, forecast, leakage, stack_external, web (100 tests)
 docs/                      METHODOLOGY, DRIVERS, DATA_FINDINGS, OUTPUT_CONTRACT, JUDGE_GUIDE, DASHBOARD,
-                           PRESENTATION_SUMMARY, demo/ (video, subtitles, script), screenshots/
+                           PRESENTATION_SUMMARY, demo/ (video, subtitles, script), presentation/ (pitch deck,
+                           pptx and pdf), screenshots/
 research/                  archived experiments, rounds 1-4 (production imports nothing from it)
 data/raw/                  the seven CSVs as supplied
 outputs/                   every intermediate and final file, plus the caches
@@ -243,7 +245,7 @@ Outside the repository, in the workspace folder that contains `celeris_control_t
 | `Problem_Statement_Extended (4)....pdf` | The original brief |
 | `student_data (6).../student_data/` | The raw CSVs as downloaded (same as `data/raw/`) |
 | `SUBMISSION/` | `celeris_control_tower.zip` (about 181 MB) and `submission.csv` |
-| `PRESENTATION/` | Pitch deck (pptx, pdf), offline dashboard, demo video, `DEMO_SCRIPT.md` (talk track and answers to likely questions), `QA/`, `STATUS.txt` |
+| `PRESENTATION/` | Local packaging folder: copies of the pitch deck (pptx, pdf), the demo video and its script, plus the offline dashboard, `DEMO_SCRIPT.md` (talk track and answers to likely questions), `QA/`, `STATUS.txt` |
 | `copilot_lab/` | Independent QA and the deck generator: validators for the submission and the cleaning, `build_deck.py`, `refresh_presentation.ps1`. `static_dashboard/` there is obsolete. |
 | `astra/`, `fable/`, `_ext/` | The two independent solutions as received (kits, reports, submissions, work folders) |
 | `new method/`, `_ref_new_method/` | Reference kit of an alternative solution kept for comparison; not used by the pipeline |
@@ -291,7 +293,8 @@ Outside the repository, in the workspace folder that contains `celeris_control_t
 - Do not edit `external/`. Its caches are fingerprinted against the raw CSVs and that code.
 - After any model, panel or feature change, run `tests/test_leakage.py` and `tests/test_stack_external.py`, then the full suite.
 - If the forecast changes, the following carry the numbers and must be updated: `README.md`, `docs/METHODOLOGY.md`,
-  `docs/PRESENTATION_SUMMARY.md`, `docs/JUDGE_GUIDE.md`, the deck (`copilot_lab/build_deck.py`), the video narration
+  `docs/PRESENTATION_SUMMARY.md`, `docs/JUDGE_GUIDE.md`, the deck (rebuild with `copilot_lab/build_deck.py`, then copy
+  the pptx and pdf to `docs/presentation/` and `PRESENTATION/`), the video narration
   (`demo_video_tools/script_data.py`) and `SUBMISSION/` (rebuild the zip with the author's local, git-ignored
   `scratch/make_package.py`: it zips the project without `.git`, `scratch/`, `node_modules/`, `outputs/web/`,
   `outputs/external/` and the research prediction archives). The dashboard captions and

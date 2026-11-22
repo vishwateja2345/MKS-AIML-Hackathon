@@ -14,13 +14,14 @@ python -m pip install -r requirements.txt
 python -m celeris.web          # builds the data pack from outputs/ and opens http://127.0.0.1:8765
 ```
 
-![Executive overview](docs/screenshots/executive_overview.png)
+[![Executive overview: click to watch the five-minute demo](docs/screenshots/executive_overview.png)](docs/demo/Celeris_Demo.mp4)
 
 The control tower has twelve views under shared filters (family, SKU, region, channel, customer), a search that
-reaches any view, filter or SKU (Ctrl K), a series map, a what-if and a guided tour. See `docs/DASHBOARD.md`. A
-five-minute narrated walkthrough is in `docs/demo/Celeris_Demo.mp4`, with subtitles and the click path in
-`docs/demo/VIDEO_SCRIPT.md`. New to the project, or briefing an AI agent? Start with `PROJECT_CONTEXT.md`: the task,
-what was built and why, the numbers, the decisions and the working rules.
+reaches any view, filter or SKU (Ctrl K), a series map, a what-if and a guided tour. See `docs/DASHBOARD.md`. Click
+the screenshot to watch the five-minute narrated walkthrough (`docs/demo/Celeris_Demo.mp4`); its subtitles and click
+path are in `docs/demo/VIDEO_SCRIPT.md`. The pitch deck (16 slides) is in `docs/presentation/` as pptx and pdf. New to
+the project, or briefing an AI agent? Start with `PROJECT_CONTEXT.md`: the task, what was built and why, the numbers,
+the decisions and the working rules.
 
 ## Results
 
