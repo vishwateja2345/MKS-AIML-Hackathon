@@ -40,7 +40,7 @@ files (forecast total, history demand, backtest WAPE).
 - **Links.** The address bar holds the view, the filters and the time window, so "Copy link" shares exactly what is on
   screen.
 - **Guided tour.** The Play button in the sidebar (or the G key) walks through fifteen steps with a caption for each.
-  `demo/Celeris_Demo.mp4` is a narrated recording of it, and `demo/VIDEO_SCRIPT.md` has the spoken script and the click path.
+  `demo/Celeris_Demo.mp4` is a film about the project, and `demo/VIDEO_SCRIPT.md` has a script and click path for recording the tour yourself.
 - Keys: 1 to 9 open a view, [ and ] step through views, T switches between the dark and light themes, ? lists the keys.
 
 History and forecast always share one timeline. The forecast zone is hatched and starts at a dotted line labelled

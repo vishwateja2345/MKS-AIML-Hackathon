@@ -69,7 +69,7 @@ root (see section 9).
 | One-command pipeline and tests | `run_pipeline.py`, `tests/` | Done. 100 tests pass |
 | Web control tower (12 views) | `web/`, `celeris/web.py`, `celeris/webdata.py` | Done |
 | Documents | `README.md`, `docs/` | Done |
-| Narrated demo video (5 min 15 s, 1080p) | `docs/demo/Celeris_Demo.mp4`, `.srt`, `VIDEO_SCRIPT.md` | Done |
+| Film about the project (5 min 24 s, 720p copy of the 1080p original) | `docs/demo/Celeris_Demo.mp4`; the tour script and click path are in `VIDEO_SCRIPT.md` | Done |
 | Pitch deck (16 slides) | `docs/presentation/Celeris_Demand_Control_Tower.pptx` and `.pdf` | Done |
 | Offline dashboard file, QA notes, talk track with answers to likely questions | workspace `PRESENTATION/` | Done, local only |
 | Submission package | workspace `SUBMISSION/celeris_control_tower.zip` | Done, rebuilt and verified by a rerun |
@@ -215,9 +215,11 @@ less generic interface.
   self-contained, and (when Chrome or Edge and Playwright exist) that all 12 views render under 3 filter states with no
   console errors.
 - Guide: `docs/DASHBOARD.md`. Screenshots: `docs/screenshots/` (12 PNGs, 1440 x 900, dark).
-- Video: `docs/demo/Celeris_Demo.mp4` is a narrated recording of the guided tour with a title card, a findings card and
-  a closing card. `docs/demo/VIDEO_SCRIPT.md` has the spoken script and click path. The voice is a local neural voice
-  (Piper); re-record with a human voice by following the script.
+- Video: `docs/demo/Celeris_Demo.mp4` is a film about the project (5 min 24 s) with animated charts, live dashboard clips
+  and word-by-word captions. The repository holds a 720p copy of about 29 MB: GitHub refuses files over 100 MB and the
+  network here cannot upload much more than 30 MB in one request. The 1080p original (246 MB) is `Celeris_Film_web.mp4`
+  in the workspace root and `PRESENTATION/Celeris_Demo.mp4`. `docs/demo/VIDEO_SCRIPT.md` is a separate script and click
+  path for recording the guided tour live.
 
 ## 9. Repository and workspace map
 
@@ -231,7 +233,7 @@ external/                  vendored Fable and Astra model code (do not edit)
 web/                       dashboard source (src/), compiled app (dist/), package files
 tests/                     cleaning, drivers, forecast, leakage, stack_external, web (100 tests)
 docs/                      METHODOLOGY, DRIVERS, DATA_FINDINGS, OUTPUT_CONTRACT, JUDGE_GUIDE, DASHBOARD,
-                           PRESENTATION_SUMMARY, demo/ (video, subtitles, script), presentation/ (pitch deck,
+                           PRESENTATION_SUMMARY, demo/ (film, tour script), presentation/ (pitch deck,
                            pptx and pdf), screenshots/
 research/                  archived experiments, rounds 1-4 (production imports nothing from it)
 data/raw/                  the seven CSVs as supplied
@@ -245,11 +247,11 @@ Outside the repository, in the workspace folder that contains `celeris_control_t
 | `Problem_Statement_Extended (4)....pdf` | The original brief |
 | `student_data (6).../student_data/` | The raw CSVs as downloaded (same as `data/raw/`) |
 | `SUBMISSION/` | `celeris_control_tower.zip` (about 181 MB) and `submission.csv` |
-| `PRESENTATION/` | Local packaging folder: copies of the pitch deck (pptx, pdf), the demo video and its script, plus the offline dashboard, `DEMO_SCRIPT.md` (talk track and answers to likely questions), `QA/`, `STATUS.txt` |
+| `PRESENTATION/` | Local packaging folder: copies of the pitch deck (pptx, pdf), the film (1080p original) and the tour script, plus the offline dashboard, `DEMO_SCRIPT.md` (talk track and answers to likely questions), `QA/`, `STATUS.txt`, and `previous/` (the earlier screen-recording demo and its subtitles) |
 | `copilot_lab/` | Independent QA and the deck generator: validators for the submission and the cleaning, `build_deck.py`, `refresh_presentation.ps1`. `static_dashboard/` there is obsolete. |
 | `astra/`, `fable/`, `_ext/` | The two independent solutions as received (kits, reports, submissions, work folders) |
 | `new method/`, `_ref_new_method/` | Reference kit of an alternative solution kept for comparison; not used by the pipeline |
-| `demo_video_tools/` | Scripts and audio that regenerate the demo video (narration, recorder, assembler) |
+| `demo_video_tools/` | Scripts and audio that regenerate the earlier screen-recording demo (a synthetic voice reading the guided tour); not the film |
 | `_verify_package/` | An old extraction used for verification; stale |
 
 ## 10. Verification state (2026-11-21)
@@ -263,10 +265,11 @@ Outside the repository, in the workspace folder that contains `celeris_control_t
 
 ## 11. Git and GitHub
 
-- Remote: `origin` = `https://github.com/vishwateja8483/MKS-AIML-Hackathon.git` (a private repository created by the
-  owner). Branch `main` is a chain of commits, one per group of files (code and documents, the web control tower, raw
-  data, outputs in parts, the demo video), all authored with the owner's GitHub no-reply address. The code and data are
-  identical to the tree verified in a fresh clone (section 10); only this file and one README line were added afterwards.
+- Remote: `origin` = `https://github.com/vishwateja2345/MKS-AIML-Hackathon.git` (private; the repository was created
+  under another account and then transferred, so the old address still redirects). Branch `main` is a chain of commits,
+  one per group of files (code and documents, the web control tower, raw data, outputs in parts, the demo film), all
+  authored with a GitHub no-reply address. The code and data are identical to the tree verified in a fresh clone
+  (section 10); only documents, the pitch deck and the demo film were added or replaced afterwards.
 - Why not one commit: the network here resets any single upload that runs longer than about 30 to 40 seconds ("curl 55,
   Connection was reset"), so one push of about 200 MB fails. The history was therefore built as commits of about 20 MB,
   pushed one by one. Push future large changes the same way (20 to 30 MB per commit); small changes push normally.
@@ -285,7 +288,8 @@ Outside the repository, in the workspace folder that contains `celeris_control_t
    outputs). The stack beat v3 in every fold; weights were kept equal.
 3. Dashboards: a Streamlit app in the repository and, in parallel, a static offline page in `copilot_lab/`; both were
    replaced by the React control tower described above.
-4. Documents, judge guide, deck, QA notes, the SUBMISSION package, the demo video, and the GitHub clean-up.
+4. Documents, judge guide, deck, QA notes, the SUBMISSION package, the demo film (it replaced an earlier screen-recording
+   video), and the GitHub clean-up.
 
 ## 13. Working rules for an agent
 

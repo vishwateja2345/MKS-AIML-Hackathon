@@ -1,13 +1,13 @@
-# Demo video: script and click path
+# Control tower tour: script and click path
 
-`Celeris_Demo.mp4` runs about five minutes at 1080p, narrated, with subtitles in `Celeris_Demo.srt`. It is the guided tour of the control tower (press `g` in the app) with a title card, a findings card and a closing card around it. The cursor moves are scripted, so the same click path works if you want to record it again with your own voice.
+`Celeris_Demo.mp4` is the film about the project. This page is separate: the spoken script and the click path for a live screen recording of the dashboard's guided tour (press `g` in the app), for example to record the tour again with your own voice. The Time column is the pacing of an earlier recording of the tour (about five minutes).
 
 ## Record it again
 
 1. Start the dashboard: `python -m celeris.web` (it opens http://127.0.0.1:8765/). A browser window of about 1440 x 810 fills a 1080p frame well.
 2. Start your screen recorder (OBS, Xbox Game Bar, QuickTime), then press `g` in the app to open the guided tour. The panel at the bottom shows the caption for each step; `Next` moves on. The `Play` button advances on its own at about 2.6 words per second, close to a reading pace.
 3. Read the "Say" column. Follow the "Do" column for the cursor moves. Keep each step as long as your speech.
-4. Spoken forms: say "S K U", "P ten", "P ninety", "I S M", "E R P", "Light G B M". The deck and the cards are not part of the app: use the closing slide of `PRESENTATION/` or skip them.
+4. Spoken forms: say "S K U", "P ten", "P ninety", "I S M", "E R P", "Light G B M". The title, findings and closing cards of the earlier recording are not part of the app: use the deck in `docs/presentation/` or skip them.
 
 ## Script
 
