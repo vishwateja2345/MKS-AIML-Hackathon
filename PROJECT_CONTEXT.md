@@ -72,7 +72,7 @@ root (see section 9).
 | Film about the project (5 min 24 s) | `docs/demo/Celeris_Demo.mp4` (720p copy); 1080p original on the GitHub release `demo-film`; tour script and click path in `VIDEO_SCRIPT.md` | Done |
 | Pitch deck (16 slides) | `docs/presentation/Celeris_Demand_Control_Tower.pptx` and `.pdf` | Done |
 | Offline dashboard file, QA notes, talk track with answers to likely questions | workspace `PRESENTATION/` | Done, local only |
-| Submission package | workspace `SUBMISSION/celeris_control_tower.zip` | Done, rebuilt and verified by a rerun |
+| Submission package | workspace `SUBMISSION/`: `Celeris_Source_Code.zip` (code and docs only, about 1 MB, the file for the portal's Source Code field) and `celeris_control_tower.zip` (full package with outputs, about 183 MB) | Done; the full package was verified by a rerun |
 | GitHub repository | section 11 | Pushed from branch `main` |
 
 ## 4. Key numbers (single source of truth)
@@ -247,7 +247,7 @@ Outside the repository, in the workspace folder that contains `celeris_control_t
 |---|---|
 | `Problem_Statement_Extended (4)....pdf` | The original brief |
 | `student_data (6).../student_data/` | The raw CSVs as downloaded (same as `data/raw/`) |
-| `SUBMISSION/` | `celeris_control_tower.zip` (about 181 MB) and `submission.csv` |
+| `SUBMISSION/` | `Celeris_Source_Code.zip` (code and docs only: no data, outputs, film, deck or screenshots; what the portal's Source Code field takes, limit 50 MB), `celeris_control_tower.zip` (full package with outputs, about 183 MB) and `submission.csv` |
 | `PRESENTATION/` | Local packaging folder: copies of the pitch deck (pptx, pdf), the film (1080p original) and the tour script, plus the offline dashboard, `DEMO_SCRIPT.md` (talk track and answers to likely questions), `QA/`, `STATUS.txt`, and `previous/` (the earlier screen-recording demo and its subtitles) |
 | `copilot_lab/` | Independent QA and the deck generator: validators for the submission and the cleaning, `build_deck.py`, `refresh_presentation.ps1`. `static_dashboard/` there is obsolete. |
 | `astra/`, `fable/`, `_ext/` | The two independent solutions as received (kits, reports, submissions, work folders) |
@@ -303,7 +303,9 @@ Outside the repository, in the workspace folder that contains `celeris_control_t
   the pptx and pdf to `docs/presentation/` and `PRESENTATION/`), the video narration
   (`demo_video_tools/script_data.py`) and `SUBMISSION/` (rebuild the zip with the author's local, git-ignored
   `scratch/make_package.py`: it zips the project without `.git`, `scratch/`, `node_modules/`, `outputs/web/`,
-  `outputs/external/` and the research prediction archives). The dashboard captions and
+  `outputs/external/` and the research prediction archives; `scratch/make_source_zip.py` builds the code-only
+  `Celeris_Source_Code.zip` from the tracked files: code and docs, no data, outputs, film, deck or screenshots). The
+  dashboard captions and
   figures are read from the data pack and update themselves.
 - After editing `web/src`, rebuild `web/dist/` and run `tests/test_web.py`. Keep `web/package-lock.json` pointing at
   `registry.npmjs.org`.

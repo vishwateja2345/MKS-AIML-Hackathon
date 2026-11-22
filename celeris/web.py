@@ -37,6 +37,9 @@ def pack_is_current() -> bool:
 
 def ensure_pack(verbose: bool = True) -> None:
     if not pack_is_current():
+        missing = [p.name for p in INPUTS[:-1] if not p.exists()]
+        if missing:
+            raise SystemExit("The pipeline outputs are missing (" + ", ".join(missing) + "). Run once: python run_pipeline.py")
         webdata.export(verbose=verbose)
 
 

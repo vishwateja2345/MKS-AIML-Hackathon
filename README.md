@@ -7,7 +7,9 @@ errors from real events, estimates unconstrained demand, forecasts November 2026
 **Submission:** `outputs/submission.csv` has 58,219 rows, one per test row in test order, with columns
 `Date, SKU_ID, Region, Units_Sold_Forecast`. Forecasts are non-negative integers with no blanks.
 
-**Quick start.** The outputs are included, so the dashboard runs right after installing the packages:
+**Quick start.** The repository includes the outputs, so the dashboard runs right after installing the packages (a
+source-only zip has no data or outputs: put the supplied CSV files in `data/raw/` and run `python run_pipeline.py` once,
+see Run below):
 
 ```bash
 python -m pip install -r requirements.txt
