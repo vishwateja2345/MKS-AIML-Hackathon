@@ -69,7 +69,7 @@ root (see section 9).
 | One-command pipeline and tests | `run_pipeline.py`, `tests/` | Done. 100 tests pass |
 | Web control tower (12 views) | `web/`, `celeris/web.py`, `celeris/webdata.py` | Done |
 | Documents | `README.md`, `docs/` | Done |
-| Film about the project (5 min 24 s, 720p copy of the 1080p original) | `docs/demo/Celeris_Demo.mp4`; the tour script and click path are in `VIDEO_SCRIPT.md` | Done |
+| Film about the project (5 min 24 s) | `docs/demo/Celeris_Demo.mp4` (720p copy); 1080p original on the GitHub release `demo-film`; tour script and click path in `VIDEO_SCRIPT.md` | Done |
 | Pitch deck (16 slides) | `docs/presentation/Celeris_Demand_Control_Tower.pptx` and `.pdf` | Done |
 | Offline dashboard file, QA notes, talk track with answers to likely questions | workspace `PRESENTATION/` | Done, local only |
 | Submission package | workspace `SUBMISSION/celeris_control_tower.zip` | Done, rebuilt and verified by a rerun |
@@ -216,10 +216,11 @@ less generic interface.
   console errors.
 - Guide: `docs/DASHBOARD.md`. Screenshots: `docs/screenshots/` (12 PNGs, 1440 x 900, dark).
 - Video: `docs/demo/Celeris_Demo.mp4` is a film about the project (5 min 24 s) with animated charts, live dashboard clips
-  and word-by-word captions. The repository holds a 720p copy of about 29 MB: GitHub refuses files over 100 MB and the
-  network here cannot upload much more than 30 MB in one request. The 1080p original (246 MB) is `Celeris_Film_web.mp4`
-  in the workspace root and `PRESENTATION/Celeris_Demo.mp4`. `docs/demo/VIDEO_SCRIPT.md` is a separate script and click
-  path for recording the guided tour live.
+  and word-by-word captions. The repository holds a 720p copy of about 29 MB: GitHub refuses files over 100 MB in a
+  repository and a `git push` over this network fails above about 30 MB. The 1080p original (246 MB) is attached to the
+  GitHub release `demo-film` (release uploads work here: 246 MB in 2 minutes), and is `Celeris_Film_web.mp4` in the
+  workspace root and `PRESENTATION/Celeris_Demo.mp4`. `docs/demo/VIDEO_SCRIPT.md` is a separate script and click path
+  for recording the guided tour live.
 
 ## 9. Repository and workspace map
 
@@ -270,9 +271,10 @@ Outside the repository, in the workspace folder that contains `celeris_control_t
   one per group of files (code and documents, the web control tower, raw data, outputs in parts, the demo film), all
   authored with a GitHub no-reply address. The code and data are identical to the tree verified in a fresh clone
   (section 10); only documents, the pitch deck and the demo film were added or replaced afterwards.
-- Why not one commit: the network here resets any single upload that runs longer than about 30 to 40 seconds ("curl 55,
+- Why not one commit: the network here resets a `git push` that runs longer than about 30 to 40 seconds ("curl 55,
   Connection was reset"), so one push of about 200 MB fails. The history was therefore built as commits of about 20 MB,
   pushed one by one. Push future large changes the same way (20 to 30 MB per commit); small changes push normally.
+  Uploads of release assets are not affected (246 MB took 2 minutes), so put big binaries on a release, not in git.
 - The earlier history was dropped on purpose because it carried a work email address. It is kept only as a local
   branch, `backup-history-private`, on the author's machine. Never push it.
 - `.gitattributes` has `* text=auto` and marks binary types, so files are stored with LF and the repo works on Linux.
